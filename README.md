@@ -75,8 +75,7 @@ with `--notes`. Keryxion/wakeword-training copies the session into
 ## Use the recordings in tests
 
 Tests in other repositories read the files from a checkout of this one. Decode
-with any FLAC reader; `manifest.json` gives each take's id, file, length and
-SHA-256.
+with any FLAC reader; `manifest.json` gives each take's id, file and length.
 
 ## Test the recorder
 
