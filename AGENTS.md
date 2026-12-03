@@ -15,5 +15,5 @@ and the recorder that makes them.
 
 These files have copies or dependents in other Keryxion repositories; a change here also belongs there.
 
-- Recordings are read by take id in Keryxion/hermes-converse's tests and copied into Keryxion/wakeword-training `fixtures/recorded/`: a new session belongs there too.
+- Recordings are read by take id in Keryxion/hermes-converse's tests, and Keryxion/wakeword-training reads them through its `voice-recordings` submodule: after adding a session, bump that submodule pin.
 - `recorder/capture-worklet.js` is the same file as Keryxion/wakeword-training `comparison/capture-worklet.js`: both capture the same audio format, so a capture fix applies to both.

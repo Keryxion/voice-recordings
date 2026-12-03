@@ -1,0 +1,468 @@
+{
+  "schema_version": 1,
+  "id": "arya-bare-2026-11-13",
+  "word": "arya",
+  "recorded_on": "2026-11-13",
+  "speaker": "repository-owner",
+  "purpose": "Independent microphone evaluation of Arya models; held out from training and threshold selection.",
+  "capture": {
+    "sample_rate": 16000,
+    "channels": 1,
+    "encoding": "FLAC PCM_16",
+    "client": "Browser comparison recorder (comparison/server.py)",
+    "echo_cancellation": true,
+    "auto_gain_control": true,
+    "noise_suppression": false,
+    "device_notes": "Repository owner browser on the local network; exact microphone/room/distance not logged."
+  },
+  "source_session": {
+    "id": "arya-bare-20261113",
+    "session_sha256": "31ad50e780ce2ba8ca7aef35eabbee650686970d04104fdb8bfd099d8822078f",
+    "profile": "arya_bare",
+    "retaken_originals": []
+  },
+  "prompts": [
+    {
+      "text": "Arya.",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ],
+      "instruction": "Your normal voice and usual ARR-ree-ya pronunciation of Arya."
+    },
+    {
+      "text": "Aria, are you there?",
+      "positive": false,
+      "instruction": "Say Aria as AIR-ee-uh (the confusable), not your Arya."
+    },
+    {
+      "text": "Arya.",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ],
+      "instruction": "Pause briefly afterwards."
+    },
+    {
+      "text": "The area is quiet.",
+      "positive": false
+    },
+    {
+      "text": "Arya, what time is it?",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ]
+    },
+    {
+      "text": "Maria, come here.",
+      "positive": false
+    },
+    {
+      "text": "Arya.",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ],
+      "instruction": "A little softer than usual; do not whisper."
+    },
+    {
+      "text": "Ariel, look at this.",
+      "positive": false
+    },
+    {
+      "text": "Arya, turn on the lights.",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ]
+    },
+    {
+      "text": "Aurora, turn on the lights.",
+      "positive": false
+    },
+    {
+      "text": "Arya.",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ],
+      "instruction": "Lean back slightly; keep your usual pronunciation."
+    },
+    {
+      "text": "Are ya ready?",
+      "positive": false
+    },
+    {
+      "text": "Arya, are you there?",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ]
+    },
+    {
+      "text": "Sorry, I missed that.",
+      "positive": false
+    },
+    {
+      "text": "Arya.",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ],
+      "instruction": "Slightly quicker, as if calling across the room."
+    },
+    {
+      "text": "Harry is on the phone.",
+      "positive": false
+    },
+    {
+      "text": "Hey Arya.",
+      "positive": true,
+      "positive_for": [
+        "Arya",
+        "Hey Arya"
+      ]
+    },
+    {
+      "text": "The weather looks nice today.",
+      "positive": false
+    },
+    {
+      "text": "Okay Arya, play some music.",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ]
+    },
+    {
+      "text": "Turn on the lights.",
+      "positive": false
+    }
+  ],
+  "clips": [
+    {
+      "index": 0,
+      "file": "01.flac",
+      "prompt": "Arya.",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ],
+      "split": "test",
+      "group": "arya-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "fff27af27450d78c3c90f580c767a8d165a86fd7952a1992dea3a13d8044ba6e",
+      "bytes": 28144,
+      "seconds": 2.24,
+      "original_wav_sha256": "112860a2fa61d81f42f865ddbd1d01aa1e0d86e5c06d3e3cc137e4f97258ce5d"
+    },
+    {
+      "index": 1,
+      "file": "02.flac",
+      "prompt": "Aria, are you there?",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "arya-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "40c233d79d8c4cd5d3cecf4eab2dc2feb0a4f24253365a4fd473521d7b7f8db4",
+      "bytes": 31565,
+      "seconds": 2.16,
+      "original_wav_sha256": "6b483c2e23ce42e27f4a7824f4636f3cf1d4ee72bb6a3ea0248748920ff804aa"
+    },
+    {
+      "index": 2,
+      "file": "03.flac",
+      "prompt": "Arya.",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ],
+      "split": "test",
+      "group": "arya-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "2c3d229ce655391b2a1e337a39cb3ae1cf7e2537fc618d6119b080cc00cfe436",
+      "bytes": 20665,
+      "seconds": 1.68,
+      "original_wav_sha256": "f74a126a8af17b10de62512ff4eb99348070ce747494ef84d8aba5ceb34d9e07"
+    },
+    {
+      "index": 3,
+      "file": "04.flac",
+      "prompt": "The area is quiet.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "arya-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "379f82e68243e6eb6349893a6c2ea48858085b9da7ce12e012a8e411d67d9d32",
+      "bytes": 30450,
+      "seconds": 2.08,
+      "original_wav_sha256": "6bfa3b996e6e401710b660b0ece784d174dc2fb9aa25755ff47abc1eb1562cfa"
+    },
+    {
+      "index": 4,
+      "file": "05.flac",
+      "prompt": "Arya, what time is it?",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ],
+      "split": "test",
+      "group": "arya-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "7271c23eb0b80f7643f79844840feb1ef4859c734b929ed8a01d88d6cb763db3",
+      "bytes": 30151,
+      "seconds": 2.08,
+      "original_wav_sha256": "0ae92896037e713bc6b3875fc0a75ddbd54977d32deb02268444701f85371523"
+    },
+    {
+      "index": 5,
+      "file": "06.flac",
+      "prompt": "Maria, come here.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "arya-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "024130c7fdcdbdbcac50950c88862ac42c36f2b7786fcadf6fd5d8e18ff39445",
+      "bytes": 28999,
+      "seconds": 2.08,
+      "original_wav_sha256": "bc5110f8d9bde5ff307fd0542e92d51b13c70e79e58e90c35f7bcccc4d562be8"
+    },
+    {
+      "index": 6,
+      "file": "07.flac",
+      "prompt": "Arya.",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ],
+      "split": "test",
+      "group": "arya-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "6cf58068b71750e14bfe1a374847767b1e82221ec67a17803c1530173ee69c9c",
+      "bytes": 21354,
+      "seconds": 1.6,
+      "original_wav_sha256": "5528b7ee87dff11e0042e1b224006328b10da6fa9b857ff3f07b855fc682fab5"
+    },
+    {
+      "index": 7,
+      "file": "08.flac",
+      "prompt": "Ariel, look at this.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "arya-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "fe978386911d3af50e8b36511f28dfbe0cb5efa5cab25d6b9e888dbdac7edab3",
+      "bytes": 34057,
+      "seconds": 2.32,
+      "original_wav_sha256": "77e052b48cb0e67ec8c6d9c9e2c6b832e9de3ce37873c0ae1f5d2cbc9fc7e12d"
+    },
+    {
+      "index": 8,
+      "file": "09.flac",
+      "prompt": "Arya, turn on the lights.",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ],
+      "split": "test",
+      "group": "arya-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "2486530415900ab4b11dd9064c0147d454cb1e02c9e19fc036bed602fc0cc27b",
+      "bytes": 33754,
+      "seconds": 2.16,
+      "original_wav_sha256": "cbd303584c916d6d9b9a77f79521005829e9c9c799d1433c1a1ac56f896c3884"
+    },
+    {
+      "index": 9,
+      "file": "10.flac",
+      "prompt": "Aurora, turn on the lights.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "arya-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "1672f7222caf269e7243663902c8a757b7534c455b263ea32b54a5af18519c24",
+      "bytes": 34328,
+      "seconds": 2.32,
+      "original_wav_sha256": "cf44521dcf8c46fbb82f341ea8ad026aad3aa75ed3bf86d203c7825b2bac0aa0"
+    },
+    {
+      "index": 10,
+      "file": "11.flac",
+      "prompt": "Arya.",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ],
+      "split": "test",
+      "group": "arya-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "2d87f4f93b2cc2abd6a8bca8c92fa5f4a1017109d0239051c9987e09e8de713e",
+      "bytes": 19657,
+      "seconds": 1.44,
+      "original_wav_sha256": "01901347bc5bf15bb628693fba3d2974052877470d13f1f50556ef666e11fa01"
+    },
+    {
+      "index": 11,
+      "file": "12.flac",
+      "prompt": "Are ya ready?",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "arya-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "11081aa67a6cd8a6169642243d3a5e2d3b711eefc67df8fcd0e860684699fa0e",
+      "bytes": 23794,
+      "seconds": 1.6,
+      "original_wav_sha256": "9ed8c01a6f945ee86bc3bb951a2ad629b318d31bd045ffb4b0d202b9d3a4e6cf"
+    },
+    {
+      "index": 12,
+      "file": "13.flac",
+      "prompt": "Arya, are you there?",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ],
+      "split": "test",
+      "group": "arya-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "7310c3d40f96eb01cde43b0b96c6c04212978da94fc1f8f1958bc37942626a94",
+      "bytes": 34546,
+      "seconds": 2.48,
+      "original_wav_sha256": "47ec2e429faeaf618e8e5b65eb57eb418bfadfb409a6b2697fc12c8fa7adbf3a"
+    },
+    {
+      "index": 13,
+      "file": "14.flac",
+      "prompt": "Sorry, I missed that.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "arya-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "bc10c42b27acaba2a65f7cf8807d201e4275472c53a42e6ec7da5ef6a220d186",
+      "bytes": 24705,
+      "seconds": 1.6,
+      "original_wav_sha256": "711a2566171b414f83a971cdd567d9165f19ec20d18a0f0a0c168fb0a1db44fa"
+    },
+    {
+      "index": 14,
+      "file": "15.flac",
+      "prompt": "Arya.",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ],
+      "split": "test",
+      "group": "arya-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "ce593210df6c5523f35a47870a523561a9d2c8aedff14cb09e87db82c581d591",
+      "bytes": 17131,
+      "seconds": 1.28,
+      "original_wav_sha256": "aa3be99fd372fa71f4f0c4f513649d378627a3ed6bb4cde0fa88941e01d25d72"
+    },
+    {
+      "index": 15,
+      "file": "16.flac",
+      "prompt": "Harry is on the phone.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "arya-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "c9f612ae6eb26306f64ff8ae190a141462fb909afb05aefeef733f79fa819f89",
+      "bytes": 28582,
+      "seconds": 1.84,
+      "original_wav_sha256": "54694c76f39257d39eaaf95d20152e1a6fb625846e0e15d90e8d71f810564012"
+    },
+    {
+      "index": 16,
+      "file": "17.flac",
+      "prompt": "Hey Arya.",
+      "positive": true,
+      "positive_for": [
+        "Arya",
+        "Hey Arya"
+      ],
+      "split": "test",
+      "group": "arya-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "3899cd553fba27f9464196ae58d6d5a4e54541ef7683bf67d2d3949b9c5ea4a6",
+      "bytes": 24007,
+      "seconds": 1.68,
+      "original_wav_sha256": "ad1e9261a13de24a46a63f931f838ac6c6ad1116415da710bcc63e45d61e625e"
+    },
+    {
+      "index": 17,
+      "file": "18.flac",
+      "prompt": "The weather looks nice today.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "arya-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "f03e1641a48b27001685924d9458a1e66bc87e6e486151ebbe866433216bdb3f",
+      "bytes": 29436,
+      "seconds": 1.92,
+      "original_wav_sha256": "ddc084446f3ff886be11b27b809cf2f7059622daed2261c8a4080f82ccbbd020"
+    },
+    {
+      "index": 18,
+      "file": "19.flac",
+      "prompt": "Okay Arya, play some music.",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ],
+      "split": "test",
+      "group": "arya-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "da2591cf0a58a56fcbfad441e5d0c96e07ca6c96e4d1030ac34eb87ed43c23f2",
+      "bytes": 36031,
+      "seconds": 2.4,
+      "original_wav_sha256": "399dbf5978ee60ab1e959b88474c5b94beff3ab295490d6638f7a52b74788dfb"
+    },
+    {
+      "index": 19,
+      "file": "20.flac",
+      "prompt": "Turn on the lights.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "arya-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "6c2d4cbe3a7098c6c722bf6f1aa6b5a58928c41555445f387af0be3ad522a276",
+      "bytes": 26572,
+      "seconds": 1.84,
+      "original_wav_sha256": "5ab4a71d1e21dc2816627bf865bda0ffcede718b1006bccac5e7a437bbd8411c"
+    }
+  ],
+  "label_profiles": {
+    "arya_bare": {
+      "positive_indices": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18
+      ],
+      "note": "Phrase detection: any utterance containing Arya, including Hey/Okay Arya, is positive."
+    }
+  },
+  "limitations": [
+    "One speaker, one session; twenty clips describe this voice and room, not general accuracy.",
+    "Prompt labels describe intended speech; no transcription was performed.",
+    "Decoded FLAC samples equal the original browser WAV PCM exactly; original WAV hashes are recorded."
+  ]
+}

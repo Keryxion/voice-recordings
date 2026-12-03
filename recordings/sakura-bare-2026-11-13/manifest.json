@@ -1,0 +1,472 @@
+{
+  "schema_version": 1,
+  "id": "sakura-bare-2026-11-13",
+  "word": "sakura",
+  "recorded_on": "2026-11-13",
+  "speaker": "repository-owner",
+  "purpose": "Independent microphone evaluation of Sakura models; held out from training and threshold selection.",
+  "capture": {
+    "sample_rate": 16000,
+    "channels": 1,
+    "encoding": "FLAC PCM_16",
+    "client": "Browser comparison recorder (comparison/server.py)",
+    "echo_cancellation": true,
+    "auto_gain_control": true,
+    "noise_suppression": false,
+    "device_notes": "Repository owner browser on the local network; exact microphone/room/distance not logged."
+  },
+  "source_session": {
+    "id": "sakura-bare-20261113-060226",
+    "session_sha256": "6ef0838af957b65d91fce9d2313c4c5dd789a628dcbd7696b1feb3f72534f5af",
+    "profile": "sakura_bare",
+    "retaken_originals": [
+      {
+        "prompt": "Sakura.",
+        "original_wav_sha256": "842942f10640f15a56aa6215a0ae19ec96121121343adfcd72ea77607fc2456e"
+      }
+    ]
+  },
+  "prompts": [
+    {
+      "text": "Sakura.",
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ],
+      "instruction": "Your normal voice and usual pronunciation of Sakura."
+    },
+    {
+      "text": "Sarah, are you there?",
+      "positive": false
+    },
+    {
+      "text": "Sakura.",
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ],
+      "instruction": "Pause briefly afterwards."
+    },
+    {
+      "text": "Laura, come here.",
+      "positive": false
+    },
+    {
+      "text": "Sakura, what time is it?",
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ]
+    },
+    {
+      "text": "Aurora, look at this.",
+      "positive": false
+    },
+    {
+      "text": "Sakura.",
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ],
+      "instruction": "A little softer than usual; do not whisper."
+    },
+    {
+      "text": "Secure the door, please.",
+      "positive": false
+    },
+    {
+      "text": "Sakura, turn on the lights.",
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ]
+    },
+    {
+      "text": "Say kura again.",
+      "positive": false
+    },
+    {
+      "text": "Sakura.",
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ],
+      "instruction": "Lean back slightly; keep your usual pronunciation."
+    },
+    {
+      "text": "Call security.",
+      "positive": false
+    },
+    {
+      "text": "Sakura, are you there?",
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ]
+    },
+    {
+      "text": "The sake is cold.",
+      "positive": false
+    },
+    {
+      "text": "Sakura.",
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ],
+      "instruction": "Slightly quicker, as if calling across the room."
+    },
+    {
+      "text": "The soccer game is on.",
+      "positive": false
+    },
+    {
+      "text": "Hey Sakura.",
+      "positive": true,
+      "positive_for": [
+        "Sakura",
+        "Hey Sakura"
+      ]
+    },
+    {
+      "text": "The weather looks nice today.",
+      "positive": false
+    },
+    {
+      "text": "Okay Sakura, play some music.",
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ]
+    },
+    {
+      "text": "Turn on the lights.",
+      "positive": false
+    }
+  ],
+  "clips": [
+    {
+      "index": 0,
+      "file": "01.flac",
+      "prompt": "Sakura.",
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ],
+      "split": "test",
+      "group": "sakura-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "49be5c3de3ff7762c3476af18eddd189581e4a80cca3a2ec6eddde32c4eb2682",
+      "bytes": 31914,
+      "seconds": 2.96,
+      "original_wav_sha256": "ff3f9e3cad6cfa2c9df24b1263e076f75c97e4b7486584e9cbee90a2836f5786"
+    },
+    {
+      "index": 1,
+      "file": "02.flac",
+      "prompt": "Sarah, are you there?",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "sakura-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "584af02c9ea1fee9b2503e8ea73bd877ccc3a70de0c7c2ff5764478d5b522ebc",
+      "bytes": 29027,
+      "seconds": 2.08,
+      "original_wav_sha256": "20657da535221ac1c7f4a0acbd49236f36150b28108daac81e53fb11e8b4f50e"
+    },
+    {
+      "index": 2,
+      "file": "03.flac",
+      "prompt": "Sakura.",
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ],
+      "split": "test",
+      "group": "sakura-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "8d56193bebc67f44886842c5c7fdbe9a4565093e1d78e86cbc97e7bb37de3239",
+      "bytes": 23939,
+      "seconds": 1.84,
+      "original_wav_sha256": "d4afabde27569df90f9050861d57e30143d796ce469742d0f8ac38ca1a1030de"
+    },
+    {
+      "index": 3,
+      "file": "04.flac",
+      "prompt": "Laura, come here.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "sakura-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "bf7f4df4c99a443f0be0260aa8fbfd108bd010aa7f96d44798c695ff7538d0d5",
+      "bytes": 24882,
+      "seconds": 1.84,
+      "original_wav_sha256": "2a8a0c5fba684fabd9585646ebebef5aec7ebb63a10511962af05dc119098223"
+    },
+    {
+      "index": 4,
+      "file": "05.flac",
+      "prompt": "Sakura, what time is it?",
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ],
+      "split": "test",
+      "group": "sakura-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "4da6321f120b46deca20460fbad994171619516852b011a718ad3100b6d9055f",
+      "bytes": 28734,
+      "seconds": 1.92,
+      "original_wav_sha256": "23fe54d7e31d004cc672921796480d07748cb0590211badf9815ed70f5b56a82"
+    },
+    {
+      "index": 5,
+      "file": "06.flac",
+      "prompt": "Aurora, look at this.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "sakura-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "3a5024d15f75fdb65a6eefe4ac9d47f98ef1125ad4480c1bfe15f934d1ef01b2",
+      "bytes": 29362,
+      "seconds": 1.92,
+      "original_wav_sha256": "032583dba5dbf1051c58c4cc1a344fab246956abe944e774b6f3df0a3c562c81"
+    },
+    {
+      "index": 6,
+      "file": "07.flac",
+      "prompt": "Sakura.",
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ],
+      "split": "test",
+      "group": "sakura-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "e893603af704084811cfbafcacfe85b64dae1cd3afbd39b332e240a3e9fac426",
+      "bytes": 19911,
+      "seconds": 1.44,
+      "original_wav_sha256": "2ddf9e8e5eeece2cb247f6f22496aebdbc7d8a38d4103166d6ebde2a38a34b5e"
+    },
+    {
+      "index": 7,
+      "file": "08.flac",
+      "prompt": "Secure the door, please.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "sakura-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "161856afc686d598b1b06d86a5208019e33c09001f1c8f641af87947e2576e0e",
+      "bytes": 32238,
+      "seconds": 1.92,
+      "original_wav_sha256": "ca36f78d7f3e9ffc6098d198b4f3b28696b46bfa7e0b956a0a869a20562efbeb"
+    },
+    {
+      "index": 8,
+      "file": "09.flac",
+      "prompt": "Sakura, turn on the lights.",
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ],
+      "split": "test",
+      "group": "sakura-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "f2b3c2fcea35a807f1fae716882124221c58f136a289277f94640b9558634ce1",
+      "bytes": 33056,
+      "seconds": 2.16,
+      "original_wav_sha256": "4ceef119182232ba89f992ddf8bf55b02b6058974c15098f696e1f2bb7f2175f"
+    },
+    {
+      "index": 9,
+      "file": "10.flac",
+      "prompt": "Say kura again.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "sakura-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "80fbbb3e207253c5161fa2fdc244acb725d46d070b57723bfecd548c80a01050",
+      "bytes": 31427,
+      "seconds": 2.32,
+      "original_wav_sha256": "f5de42dbc4e067d2c6b3caf87023747ea60de0522904c92d91cdc8446d19a2aa"
+    },
+    {
+      "index": 10,
+      "file": "11.flac",
+      "prompt": "Sakura.",
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ],
+      "split": "test",
+      "group": "sakura-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "e489679a038a6ffac1f0ae285c1670b6ac86de131742c25e2a1465b944278079",
+      "bytes": 22887,
+      "seconds": 1.84,
+      "original_wav_sha256": "863aa7ce51a7d0c1c8fff59e76ef05dd057a213560535363b0ad8fd37af3129f"
+    },
+    {
+      "index": 11,
+      "file": "12.flac",
+      "prompt": "Call security.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "sakura-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "55b924be28acd78219e063d280f6670fe729f3d0d6fe139eda40ebbbe3b19dd8",
+      "bytes": 38910,
+      "seconds": 3.04,
+      "original_wav_sha256": "775044d27efb0e981e3699120efe52f62d6dbdff04ae24934cef867a52af7a10"
+    },
+    {
+      "index": 12,
+      "file": "13.flac",
+      "prompt": "Sakura, are you there?",
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ],
+      "split": "test",
+      "group": "sakura-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "86d7cab7868317fb645f635b28279b09f9cbaac9ee7b33106e60c6daa9917a17",
+      "bytes": 37027,
+      "seconds": 2.48,
+      "original_wav_sha256": "b0758066007d705bbfbd2f48a0d9a19ed6e145fe4ac491d25fc88fc5e8c00908"
+    },
+    {
+      "index": 13,
+      "file": "14.flac",
+      "prompt": "The sake is cold.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "sakura-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "f0b3d49b6c9430598bc89d1b53aeb36bbba63751c359f8d60f1ce0c2c4d5fbf9",
+      "bytes": 45215,
+      "seconds": 2.88,
+      "original_wav_sha256": "d41fe46c35a38ecc7ee72aadd563b8bb02e2a0bac2781fc0505fb204ecf11de7"
+    },
+    {
+      "index": 14,
+      "file": "15.flac",
+      "prompt": "Sakura.",
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ],
+      "split": "test",
+      "group": "sakura-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "ed3840122b142bfd6b429df23dc24418a81b7e8d07c5979735bb89e2b219071c",
+      "bytes": 24944,
+      "seconds": 1.76,
+      "original_wav_sha256": "8086315508f8ddd14ffd9e116bb1ff884170087c77b2240d1e6786c11979d65f"
+    },
+    {
+      "index": 15,
+      "file": "16.flac",
+      "prompt": "The soccer game is on.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "sakura-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "429447a198fffba79b7ae7ca046f4052168851f75668d2761c2d473634f4238e",
+      "bytes": 31995,
+      "seconds": 2.32,
+      "original_wav_sha256": "7810218780124ac356f0b26f7cab90ab29c1ac71247670e4e159ae32eff5d5ec"
+    },
+    {
+      "index": 16,
+      "file": "17.flac",
+      "prompt": "Hey Sakura.",
+      "positive": true,
+      "positive_for": [
+        "Sakura",
+        "Hey Sakura"
+      ],
+      "split": "test",
+      "group": "sakura-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "10148f389e21b5d40d8b58be20261e392428864d1182e98d5ff5b3e269e0dd4e",
+      "bytes": 26258,
+      "seconds": 2.08,
+      "original_wav_sha256": "885d8d97810c85d088d1fb73a10c6aeede65252e6dac688da44fa7b4af9cd57c"
+    },
+    {
+      "index": 17,
+      "file": "18.flac",
+      "prompt": "The weather looks nice today.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "sakura-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "0ce738691332274647ee590ccbfccb4c54d4c085cf11e6182a3e8c88e4efe60f",
+      "bytes": 37218,
+      "seconds": 2.64,
+      "original_wav_sha256": "d93b8efdf5d4e88fcb6e6a36f7ac4fbc9b684457d7af0e998cdc44407a11d8fc"
+    },
+    {
+      "index": 18,
+      "file": "19.flac",
+      "prompt": "Okay Sakura, play some music.",
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ],
+      "split": "test",
+      "group": "sakura-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "fe1ee78ba7160bc15f21f5a69ad67c47068c3a082772927f6fcb1d12ae209128",
+      "bytes": 44906,
+      "seconds": 2.96,
+      "original_wav_sha256": "ccc972f2a778a5c5061c0bf70ac093904e60d81571acdf3b8c09bdab9c787309"
+    },
+    {
+      "index": 19,
+      "file": "20.flac",
+      "prompt": "Turn on the lights.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "sakura-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "360ea85945dc80b631186a3cf2bdf5711e5b3f8bb0eb4e138485e7554f17fb11",
+      "bytes": 49000,
+      "seconds": 4.0,
+      "original_wav_sha256": "e439b87efce12772b68b40f72641403d8bb11525ad599cd85ff42fa9f6b62b94"
+    }
+  ],
+  "label_profiles": {
+    "sakura_bare": {
+      "positive_indices": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18
+      ],
+      "note": "Phrase detection: any utterance containing Sakura, including Hey/Okay Sakura, is positive."
+    }
+  },
+  "limitations": [
+    "One speaker, one session; twenty clips describe this voice and room, not general accuracy.",
+    "Prompt labels describe intended speech; no transcription was performed.",
+    "Decoded FLAC samples equal the original browser WAV PCM exactly; original WAV hashes are recorded."
+  ]
+}
