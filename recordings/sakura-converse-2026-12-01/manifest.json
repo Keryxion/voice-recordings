@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "id": "sakura-converse-2026-12-01",
+  "recorded_on": "2026-12-01",
+  "speaker": "repository-owner",
+  "capture": {
+    "client": "Hermes Converse MacBook Pro input stream",
+    "sample_rate": 16000,
+    "channels": 1,
+    "encoding": "FLAC PCM_16"
+  },
+  "source": {
+    "host": "sakura.z13.org",
+    "directory": "~/.hermes/logs/converse-recordings",
+    "snapshot_time": "2026-12-01T16:43:00-05:00",
+    "original_wavs": {
+      "repository": "Keryxion/wakeword-training",
+      "tag": "sakura-owner-inputs-2026-12-01",
+      "asset": "sakura-owner-input-wavs-2026-12-01.zip",
+      "sha256": "98cc64dbbe09ce0d80449d8a25a1909b304d17e72e96e3abde3a47b1f22b35d0"
+    }
+  },
+  "purpose": "Development and training only. All three inputs share one conversation session. Split fixed before threshold selection.",
+  "labels": "Hey Arya phrase occurrence, including quoted speech. Source transcripts corroborated by independent offline Whisper replay. Approximate word times are relative to the original input WAV.",
+  "captures": [
+    {
+      "id": "input-0e8dbade1b3549cf8d0aa0045487c705",
+      "device": "MacBook Pro",
+      "conversation_session_id": "15ddaeeab13d493b8a5baf7be872c797",
+      "recording_started_unix_ms": 1796157538734,
+      "original_wav_sha256": "1e1bb25a91cdbea423984df7b81e506ad9e9394d2009f5a3d2bcb8cbd3eb154f",
+      "jsonl_sha256": "df7019f9bcac3711ebffcf61ee724b9b1931e43c032e78dc2f7abc08f7611f48",
+      "pcm_sha256": "1e440fb837148ed5226ce4e4349020a0d6b98d3e6fa762881dde66b6539c8474",
+      "frames": 2741760,
+      "reason": "capture",
+      "split": "train",
+      "group": "15ddaeeab13d493b8a5baf7be872c797",
+      "files": [
+        "input-0e8dbade1b3549cf8d0aa0045487c705-part-01.flac",
+        "input-0e8dbade1b3549cf8d0aa0045487c705-part-02.flac",
+        "input-0e8dbade1b3549cf8d0aa0045487c705-part-03.flac",
+        "input-0e8dbade1b3549cf8d0aa0045487c705-part-04.flac"
+      ]
+    },
+    {
+      "id": "input-de4a275a54844522bf04e6ef4ce5aaf4",
+      "device": "MacBook Pro",
+      "conversation_session_id": "15ddaeeab13d493b8a5baf7be872c797",
+      "recording_started_unix_ms": 1796157743261,
+      "original_wav_sha256": "af0538ba3e1d31604a1155a5c159776d290fcf47cdbac6b2c37d5859e681a160",
+      "jsonl_sha256": "e238ff8dfeabf883734cb20e4cd829f58adf7d9f1bb31a8b0ab1f9f0f1cf9fa8",
+      "pcm_sha256": "6f8ec51a678f4d862ceb5c72ec60142c6a3dfc3534794d6110820b2d2f5a8449",
+      "frames": 23360,
+      "reason": "capture",
+      "split": "train",
+      "group": "15ddaeeab13d493b8a5baf7be872c797",
+      "files": [
+        "input-de4a275a54844522bf04e6ef4ce5aaf4.flac"
+      ]
+    },
+    {
+      "id": "input-b859bdd48c7f437983748bdb1bc23745",
+      "device": "MacBook Pro",
+      "conversation_session_id": "15ddaeeab13d493b8a5baf7be872c797",
+      "recording_started_unix_ms": 1796158042085,
+      "original_wav_sha256": "9d791786b4f377bbb3000dad9135f838e7d263ce71e45b987de86f1051a31838",
+      "jsonl_sha256": "49fbc8a2e9e7c332e44824a3e5bcf8ee3c67aa13fbbf33a1903e1fb1905220da",
+      "pcm_sha256": "2c6150029ca3015dc8021178030db2a41e3945131e79f625100a32eb17471fd8",
+      "frames": 118080,
+      "reason": "capture",
+      "split": "train",
+      "group": "15ddaeeab13d493b8a5baf7be872c797",
+      "files": [
+        "input-b859bdd48c7f437983748bdb1bc23745.flac"
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "index": 1,
+      "file": "input-0e8dbade1b3549cf8d0aa0045487c705-part-01.flac",
+      "source_capture": "input-0e8dbade1b3549cf8d0aa0045487c705",
+      "start_sample": 0,
+      "frames": 685440,
+      "seconds": 42.84,
+      "bytes": 611358,
+      "sha256": "8f470971ac6506ec4b4879b3b11517f8625e44ed5c69f7cf72438c3ab8aa67e0",
+      "pcm_sha256": "3c63b0c03069c193e762f7222eaf5f7b65e580bc01e7524e0b53a78c7443e3d3",
+      "original_wav_sha256": "1e1bb25a91cdbea423984df7b81e506ad9e9394d2009f5a3d2bcb8cbd3eb154f",
+      "split": "train",
+      "group": "15ddaeeab13d493b8a5baf7be872c797",
+      "prompt": "Discussion of the current build; no wake phrase transcribed.",
+      "speaker": "repository-owner",
+      "positive": false,
+      "positive_for": [],
+      "label_scope": [
+        "Hey Arya"
+      ]
+    },
+    {
+      "index": 2,
+      "file": "input-0e8dbade1b3549cf8d0aa0045487c705-part-02.flac",
+      "source_capture": "input-0e8dbade1b3549cf8d0aa0045487c705",
+      "start_sample": 685440,
+      "frames": 685440,
+      "seconds": 42.84,
+      "bytes": 655817,
+      "sha256": "72fb41d0d71c90a4914220f5b2ee8f7b5c97ca82a78766eee49c2d46d081e3f8",
+      "pcm_sha256": "7b104d3143766cf4e8368a0cfcfa5308fea9ae73abb4922ff2a008bf5f026150",
+      "original_wav_sha256": "1e1bb25a91cdbea423984df7b81e506ad9e9394d2009f5a3d2bcb8cbd3eb154f",
+      "split": "train",
+      "group": "15ddaeeab13d493b8a5baf7be872c797",
+      "prompt": "Discussion of the current build; no wake phrase transcribed.",
+      "speaker": "repository-owner",
+      "positive": false,
+      "positive_for": [],
+      "label_scope": [
+        "Hey Arya"
+      ]
+    },
+    {
+      "index": 3,
+      "file": "input-0e8dbade1b3549cf8d0aa0045487c705-part-03.flac",
+      "source_capture": "input-0e8dbade1b3549cf8d0aa0045487c705",
+      "start_sample": 1370880,
+      "frames": 685440,
+      "seconds": 42.84,
+      "bytes": 693712,
+      "sha256": "8a383d2cda4228b1439e914ffc5953f2b0e44bd638943a8c0f1678ac01e1a181",
+      "pcm_sha256": "68ff53f430b7ee8175f838383bb48b6b0ffac18ed638ee0ef83c560484394803",
+      "original_wav_sha256": "1e1bb25a91cdbea423984df7b81e506ad9e9394d2009f5a3d2bcb8cbd3eb154f",
+      "split": "train",
+      "group": "15ddaeeab13d493b8a5baf7be872c797",
+      "prompt": "Discussion of the current build; no wake phrase transcribed.",
+      "speaker": "repository-owner",
+      "positive": false,
+      "positive_for": [],
+      "label_scope": [
+        "Hey Arya"
+      ]
+    },
+    {
+      "index": 4,
+      "file": "input-0e8dbade1b3549cf8d0aa0045487c705-part-04.flac",
+      "source_capture": "input-0e8dbade1b3549cf8d0aa0045487c705",
+      "start_sample": 2056320,
+      "frames": 685440,
+      "seconds": 42.84,
+      "bytes": 693023,
+      "sha256": "172860ff59e4bf331990bd60fdc42d28d27f37d46f7ec639bf088305bed4d8b8",
+      "pcm_sha256": "8f1333a560e205b465c3494586671d6b85cf66d14aa34bc8d36da84bda0542dd",
+      "original_wav_sha256": "1e1bb25a91cdbea423984df7b81e506ad9e9394d2009f5a3d2bcb8cbd3eb154f",
+      "split": "train",
+      "group": "15ddaeeab13d493b8a5baf7be872c797",
+      "prompt": "Discussion of the current build; no wake phrase transcribed.",
+      "speaker": "repository-owner",
+      "positive": false,
+      "positive_for": [],
+      "label_scope": [
+        "Hey Arya"
+      ]
+    },
+    {
+      "index": 5,
+      "file": "input-de4a275a54844522bf04e6ef4ce5aaf4.flac",
+      "source_capture": "input-de4a275a54844522bf04e6ef4ce5aaf4",
+      "start_sample": 0,
+      "frames": 23360,
+      "seconds": 1.46,
+      "bytes": 24586,
+      "sha256": "5e0364cbb83f5cd3ca0f26298f2ca1ad3610599c2cb9353034ce7cb9d755f94f",
+      "pcm_sha256": "6f8ec51a678f4d862ceb5c72ec60142c6a3dfc3534794d6110820b2d2f5a8449",
+      "original_wav_sha256": "af0538ba3e1d31604a1155a5c159776d290fcf47cdbac6b2c37d5859e681a160",
+      "split": "train",
+      "group": "15ddaeeab13d493b8a5baf7be872c797",
+      "prompt": "I did.",
+      "speaker": "repository-owner",
+      "positive": false,
+      "positive_for": [],
+      "label_scope": [
+        "Hey Arya"
+      ]
+    },
+    {
+      "index": 6,
+      "file": "input-b859bdd48c7f437983748bdb1bc23745.flac",
+      "source_capture": "input-b859bdd48c7f437983748bdb1bc23745",
+      "start_sample": 0,
+      "frames": 118080,
+      "seconds": 7.38,
+      "bytes": 139148,
+      "sha256": "039b76a1ef1beb48784c7915b269109473520a2d52432ab011e90f345f78277d",
+      "pcm_sha256": "2c6150029ca3015dc8021178030db2a41e3945131e79f625100a32eb17471fd8",
+      "original_wav_sha256": "9d791786b4f377bbb3000dad9135f838e7d263ce71e45b987de86f1051a31838",
+      "split": "train",
+      "group": "15ddaeeab13d493b8a5baf7be872c797",
+      "prompt": "Discusses wake words and says “Hey Arya” mid-utterance.",
+      "speaker": "repository-owner",
+      "positive": true,
+      "positive_for": [
+        "Hey Arya"
+      ],
+      "label_scope": [
+        "Hey Arya"
+      ],
+      "phrase_seconds": [
+        3.62,
+        4.38
+      ]
+    }
+  ],
+  "limitations": [
+    "One speaker and device, one session. Some input streams include long pauses. Reassemble numbered chunks in capture.files order and score the original capture once.",
+    "Wake-triggered captures with uncertain contents, host simulation, output audio and acoustic test playback were excluded."
+  ]
+}

@@ -16,7 +16,16 @@
       "file": "01-talk-quiet.flac",
       "seconds": 32.48,
       "bytes": 549809,
-      "sha256": "65530a50ca54d94232c496fe276b9235225e6788c8730ec7f26578ed42e768dd"
+      "sha256": "65530a50ca54d94232c496fe276b9235225e6788c8730ec7f26578ed42e768dd",
+      "positive": false,
+      "positive_for": [],
+      "label_scope": [
+        "Hey Arya"
+      ],
+      "split": "test",
+      "group": "voice-recordings-2026-11-15",
+      "frames": 519680,
+      "pcm_sha256": "6c7fdc7f8e21c420e42ded24c44db926782a2f82758fe76c0781bd9fdb0fb270"
     },
     {
       "index": 1,
@@ -25,7 +34,16 @@
       "file": "02-talk-over-tv.flac",
       "seconds": 44.0,
       "bytes": 863319,
-      "sha256": "2e9a51bb355b1f1237438a5273553851a38d5135def055189ad9c3046dda9d5e"
+      "sha256": "2e9a51bb355b1f1237438a5273553851a38d5135def055189ad9c3046dda9d5e",
+      "positive": false,
+      "positive_for": [],
+      "label_scope": [
+        "Hey Arya"
+      ],
+      "split": "test",
+      "group": "voice-recordings-2026-11-15",
+      "frames": 704000,
+      "pcm_sha256": "6b0691805420fe5022a3d515ebb43f2aa46ce9cd7e5414d8402a1fc7f290fd50"
     },
     {
       "index": 2,
@@ -34,7 +52,17 @@
       "file": "03-room-only.flac",
       "seconds": 60.0,
       "bytes": 923082,
-      "sha256": "fa5972a637d4f0b4d44eedd762494156fa14974b60eab8bf24f7055de14ea8ba"
+      "sha256": "fa5972a637d4f0b4d44eedd762494156fa14974b60eab8bf24f7055de14ea8ba",
+      "positive": false,
+      "positive_for": [],
+      "label_scope": [
+        "Hey Arya"
+      ],
+      "split": "test",
+      "group": "voice-recordings-2026-11-15",
+      "frames": 960000,
+      "pcm_sha256": "4691b40a2ddce384716ee7cce99c991d45c4fc60f5275e41eedc8e1ef50c4260"
     }
-  ]
+  ],
+  "labels": "The full three takes were transcribed with offline faster-whisper base; none contains a transcribed Hey Arya. This label applies only to that phrase."
 }
