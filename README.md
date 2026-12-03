@@ -57,6 +57,21 @@ certificate and listen only where the proxy connects:
 
 Point the proxy at port 8792 and open `https://recorder.example.net/?key=<key>`.
 
+## Record training enrolment
+
+To give wake-word models your real voice, record a session from a labelled
+list of short clips:
+
+```sh
+.venv/bin/python recorder/server.py --takes takes/hey-arya-enrolment.json \
+  --session hey-arya-enrolment-2026-12-04 --notes "AirPods, office, quiet"
+```
+
+Each clip keeps its take's `positive` and `positive_for` labels. Record
+several sessions in different rooms, distances and microphones; describe each
+with `--notes`. Keryxion/wakeword-training copies the session into
+`fixtures/recorded/` as training data.
+
 ## Use the recordings in tests
 
 Tests in other repositories read the files from a checkout of this one. Decode

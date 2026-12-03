@@ -1,0 +1,383 @@
+{
+  "purpose": "training-enrolment",
+  "target": "Hey Arya",
+  "description": "Short owner-voice clips for training Hey Arya models.",
+  "takes": [
+    {
+      "id": "hey-arya-01",
+      "text": "Hey Arya.",
+      "instruction": "Your normal voice and usual pronunciation of Arya. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Hey Arya",
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "hey-arya-02",
+      "text": "Hey Arya.",
+      "instruction": "A little faster than usual. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Hey Arya",
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "negative-03",
+      "text": "Hey Ara.",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": false,
+      "max_seconds": 5
+    },
+    {
+      "id": "hey-arya-04",
+      "text": "Hey Arya.",
+      "instruction": "A little slower than usual. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Hey Arya",
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "hey-arya-05",
+      "text": "Hey Arya.",
+      "instruction": "A little softer than usual; do not whisper. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Hey Arya",
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "negative-06",
+      "text": "Hey Aaron.",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": false,
+      "max_seconds": 5
+    },
+    {
+      "id": "hey-arya-07",
+      "text": "Hey Arya.",
+      "instruction": "A little louder, as if calling from another room. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Hey Arya",
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "hey-arya-08",
+      "text": "Hey Arya.",
+      "instruction": "From about one metre away. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Hey Arya",
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "negative-09",
+      "text": "Hey Mira.",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": false,
+      "max_seconds": 5
+    },
+    {
+      "id": "hey-arya-10",
+      "text": "Hey Arya.",
+      "instruction": "From about three metres away. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Hey Arya",
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "hey-arya-11",
+      "text": "Hey Arya.",
+      "instruction": "Turned away from the microphone. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Hey Arya",
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "negative-12",
+      "text": "Hey Kara.",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": false,
+      "max_seconds": 5
+    },
+    {
+      "id": "hey-arya-13",
+      "text": "Hey Arya.",
+      "instruction": "As a question. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Hey Arya",
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "hey-arya-14",
+      "text": "Hey Arya.",
+      "instruction": "Tired or relaxed, as late at night. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Hey Arya",
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "negative-15",
+      "text": "Hey Tanya.",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": false,
+      "max_seconds": 5
+    },
+    {
+      "id": "hey-arya-16",
+      "text": "Hey Arya.",
+      "instruction": "Firmly, as if repeating yourself. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Hey Arya",
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "hey-arya-17",
+      "text": "Hey Arya.",
+      "instruction": "With a short pause between Hey and Arya. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Hey Arya",
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "negative-18",
+      "text": "Hey Ryan.",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": false,
+      "max_seconds": 5
+    },
+    {
+      "id": "hey-arya-19",
+      "text": "Hey Arya.",
+      "instruction": "Run together quickly, as one word. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Hey Arya",
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "hey-arya-20",
+      "text": "Hey Arya.",
+      "instruction": "With the TV or music playing. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Hey Arya",
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "negative-21",
+      "text": "Hey Gary.",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": false,
+      "max_seconds": 5
+    },
+    {
+      "id": "hey-arya-22",
+      "text": "Hey Arya.",
+      "instruction": "Your normal voice again. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Hey Arya",
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "hey-arya-23",
+      "text": "Hey Arya.",
+      "instruction": "Across the room, at normal volume. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Hey Arya",
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "negative-24",
+      "text": "Hey Carrie.",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": false,
+      "max_seconds": 5
+    },
+    {
+      "id": "arya-25",
+      "text": "Arya.",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "arya-26",
+      "text": "Arya.",
+      "instruction": "A little softer than usual; do not whisper. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "negative-27",
+      "text": "Hey Amy.",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": false,
+      "max_seconds": 5
+    },
+    {
+      "id": "arya-28",
+      "text": "Arya.",
+      "instruction": "From about three metres away. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "arya-29",
+      "text": "Arya.",
+      "instruction": "As a question. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "negative-30",
+      "text": "Hey Arthur.",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": false,
+      "max_seconds": 5
+    },
+    {
+      "id": "arya-31",
+      "text": "Arya.",
+      "instruction": "Firmly, as if repeating yourself. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "arya-32",
+      "text": "Arya.",
+      "instruction": "A little faster than usual. Then stop.",
+      "positive": true,
+      "positive_for": [
+        "Arya"
+      ],
+      "max_seconds": 5
+    },
+    {
+      "id": "negative-33",
+      "text": "Hey Anya.",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": false,
+      "max_seconds": 5
+    },
+    {
+      "id": "negative-34",
+      "text": "Hey Riya.",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": false,
+      "max_seconds": 5
+    },
+    {
+      "id": "negative-35",
+      "text": "Hey ya.",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": false,
+      "max_seconds": 5
+    },
+    {
+      "id": "negative-36",
+      "text": "Hey, are you up?",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": false,
+      "max_seconds": 5
+    },
+    {
+      "id": "negative-37",
+      "text": "Hey, I hear you.",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": false,
+      "max_seconds": 5
+    },
+    {
+      "id": "negative-38",
+      "text": "Hey there, how's it going?",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": false,
+      "max_seconds": 5
+    },
+    {
+      "id": "negative-39",
+      "text": "Are you ready?",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": false,
+      "max_seconds": 5
+    },
+    {
+      "id": "negative-40",
+      "text": "Our yard is big.",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": false,
+      "max_seconds": 5
+    },
+    {
+      "id": "negative-41",
+      "text": "I'll call her later.",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": false,
+      "max_seconds": 5
+    },
+    {
+      "id": "negative-42",
+      "text": "Okay, sounds good.",
+      "instruction": "Your normal voice. Then stop.",
+      "positive": false,
+      "max_seconds": 5
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-"""Recorder for long voice takes. Saves each take once as lossless FLAC; no cloud audio transport."""
+"""Recorder for voice takes. Saves each take once as lossless FLAC; no cloud audio transport."""
 
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from http.cookies import SimpleCookie
@@ -11,7 +11,24 @@ import soundfile as sf
 
 ROOT = Path(__file__).resolve().parents[1]
 RATE = 16000
-TAKES = json.loads((ROOT / "takes.json").read_text())
+DEFAULT_TAKES = ROOT / "takes.json"
+
+
+def load_takes(path=DEFAULT_TAKES):
+    """A take list: takes.json's plain list, or {"purpose", "target", "takes"} for training enrolment."""
+    data = json.loads(Path(path).read_text())
+    meta = {} if isinstance(data, list) else {k: v for k, v in data.items() if k != "takes"}
+    takes = data if isinstance(data, list) else data["takes"]
+    ids = [t["id"] for t in takes]
+    if len(set(ids)) != len(ids):
+        raise ValueError(f"{path}: take ids must be unique")
+    for take in takes:
+        if "positive_for" in take and take.get("positive") is not True:
+            raise ValueError(f"{path}: {take['id']} lists positive_for but is not positive")
+    return meta, takes
+
+
+TAKES = load_takes()[1]
 # The microphone settings the Arya clients use; the page requests the same.
 CAPTURE = {"sample_rate": RATE, "channels": 1, "echo_cancellation": True,
            "noise_suppression": False, "auto_gain_control": True}
@@ -23,19 +40,35 @@ def write_manifest(directory, session):
     pending.replace(directory / "manifest.json")
 
 
-def open_session(directory, notes=""):
-    """Create the session's manifest, or resume the one already there."""
+def open_session(directory, notes="", takes_file=None):
+    """Create the session's manifest, or resume the one already there. A session records its take list."""
+    takes_file = Path(takes_file or DEFAULT_TAKES).resolve()
+    relative = takes_file.relative_to(ROOT).as_posix()
+    meta, _ = load_takes(takes_file)
     directory.mkdir(parents=True, exist_ok=True)
     if not (directory / "manifest.json").exists():
-        write_manifest(directory, {"id": directory.name, "capture": CAPTURE, "notes": notes, "clips": []})
-    return json.loads((directory / "manifest.json").read_text())
+        session = {"id": directory.name, "capture": CAPTURE, "notes": notes, "clips": []}
+        if takes_file != DEFAULT_TAKES.resolve():
+            session = {"id": directory.name, "takes": relative, **{k: meta[k] for k in ("purpose", "target") if k in meta},
+                       "capture": CAPTURE, "notes": notes, "clips": []}
+        write_manifest(directory, session)
+    session = json.loads((directory / "manifest.json").read_text())
+    if session.get("takes", DEFAULT_TAKES.relative_to(ROOT).as_posix()) != relative:
+        raise ValueError(f"Session {session['id']} was recorded with {session.get('takes', 'takes.json')}; pass that --takes")
+    return session
+
+
+def session_takes(directory):
+    session = json.loads((directory / "manifest.json").read_text())
+    return load_takes(ROOT / session.get("takes", "takes.json"))[1]
 
 
 def save_clip(directory, index, payload):
     session = json.loads((directory / "manifest.json").read_text())
-    if not 0 <= index < len(TAKES):
+    takes = session_takes(directory)
+    if not 0 <= index < len(takes):
         raise ValueError("No such take")
-    take = TAKES[index]
+    take = takes[index]
     if not RATE <= len(payload) <= RATE * 2 * (take["max_seconds"] + 1) or len(payload) % 2:
         raise ValueError(f"Expected 0.5–{take['max_seconds']} seconds of PCM16 mono at 16 kHz")
     if any(c["index"] == index for c in session["clips"]):
@@ -51,7 +84,8 @@ def save_clip(directory, index, payload):
         pending.unlink(missing_ok=True)
         raise ValueError("Lossless audio verification failed")
     pending.replace(path)
-    session["clips"].append({"index": index, "take": take["id"], "prompt": take["text"], "file": path.name,
+    labels = {k: take[k] for k in ("positive", "positive_for") if k in take}
+    session["clips"].append({"index": index, "take": take["id"], "prompt": take["text"], **labels, "file": path.name,
                              "seconds": len(pcm) / RATE, "bytes": path.stat().st_size,
                              "sha256": hashlib.sha256(path.read_bytes()).hexdigest()})
     session["clips"].sort(key=lambda c: c["index"])
@@ -107,6 +141,8 @@ def main():
     p.add_argument("--session", default=datetime.date.today().isoformat(),
                    help="Directory under recordings/; an existing session resumes (default: today's date)")
     p.add_argument("--notes", default="", help="Microphone/device, room, distance and background noise")
+    p.add_argument("--takes", type=Path, default=DEFAULT_TAKES,
+                   help="Take list to record (default: takes.json; e.g. takes/hey-arya-enrolment.json)")
     p.add_argument("--public-host", help="Host name the recorder is opened under from other machines, over HTTPS")
     p.add_argument("--cert", type=Path, help="TLS certificate for --public-host")
     p.add_argument("--key", type=Path, help="TLS private key for --public-host")
@@ -133,10 +169,14 @@ def main():
     directory = ROOT / "recordings" / args.session
     if directory.parent != ROOT / "recordings":
         p.error("--session is one directory name")
-    open_session(directory, args.notes)
+    try:
+        open_session(directory, args.notes, args.takes)
+    except ValueError as error:
+        p.error(str(error))
+    takes = session_takes(directory)
     previews, retakes = ROOT / "work/previews" / args.session, ROOT / "work/retakes"
     lock = threading.Lock()
-    largest = max(t["max_seconds"] for t in TAKES)
+    largest = max(t["max_seconds"] for t in takes)
 
     class Handler(BaseHTTPRequestHandler):
         def send(self, data, status=200, kind="application/json", cookie=False):
@@ -176,7 +216,7 @@ def main():
             if path == "/capture-worklet.js":
                 return self.send((ROOT / "recorder/capture-worklet.js").read_bytes(), kind="application/javascript")
             if path == "/api/status":
-                return self.send({"session": json.loads((directory / "manifest.json").read_text()), "takes": TAKES})
+                return self.send({"session": json.loads((directory / "manifest.json").read_text()), "takes": takes})
             if path.startswith("/api/audio/") or path.startswith("/api/spectrogram/"):
                 try:
                     index = int(path.rsplit("/", 1)[1])
