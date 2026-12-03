@@ -31,3 +31,14 @@ clip carries the take's labels:
   ]
 }
 ```
+
+## Labelled wake-word sessions
+
+The sessions from Keryxion/wakeword-training (`arya-bare-2026-11-13`,
+`cancel-human-2026-11-11`, `hermie-bare-2026-11-13`, `penny-bare-2026-11-13`,
+`sakura-bare-2026-11-13`, `saved-owner-bank-2026-11-10`) moved here unchanged
+on 2026-12-03. Their manifests carry wake-word labels: each clip has a boolean
+`positive`, optional per-phrase `positive_for`, a `split` (`train` clips may
+train models, `test` clips measure them) and a session `group`. Some also
+have `label_profiles` overlays. wakeword-training reads this repository as a
+submodule pinned to a commit.

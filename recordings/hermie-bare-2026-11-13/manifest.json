@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "id": "hermie-bare-2026-11-13",
+  "word": "hermie",
+  "recorded_on": "2026-11-13",
+  "speaker": "repository-owner",
+  "purpose": "Independent microphone evaluation of bare-name Hermie models; held out from training and threshold selection.",
+  "capture": {
+    "sample_rate": 16000,
+    "channels": 1,
+    "encoding": "FLAC PCM_16",
+    "client": "Browser comparison recorder (comparison/server.py, network HTTPS mode)",
+    "echo_cancellation": true,
+    "auto_gain_control": true,
+    "noise_suppression": false,
+    "device_notes": "Repository owner browser on the local network; exact microphone/room/distance not logged."
+  },
+  "source_session": {
+    "id": "hermie-bare-20261113-041717",
+    "session_sha256": "e8f9615bd848904211717876e57ed81cbe9dc82155d810e7232648bf3c290bd4",
+    "profile": "hermie_bare"
+  },
+  "prompts": [
+    {
+      "text": "Hermie.",
+      "positive": true,
+      "positive_for": [
+        "Hermie"
+      ],
+      "instruction": "Your normal voice and usual pronunciation of Hermie."
+    },
+    {
+      "text": "Hermes, are you there?",
+      "positive": false
+    },
+    {
+      "text": "Hermie.",
+      "positive": true,
+      "positive_for": [
+        "Hermie"
+      ],
+      "instruction": "Pause briefly afterwards."
+    },
+    {
+      "text": "Henry, come here.",
+      "positive": false
+    },
+    {
+      "text": "Hermie, what time is it?",
+      "positive": true,
+      "positive_for": [
+        "Hermie"
+      ]
+    },
+    {
+      "text": "Ernie, look at this.",
+      "positive": false
+    },
+    {
+      "text": "Hermie.",
+      "positive": true,
+      "positive_for": [
+        "Hermie"
+      ],
+      "instruction": "A little softer than usual; do not whisper."
+    },
+    {
+      "text": "Harry, turn on the lights.",
+      "positive": false
+    },
+    {
+      "text": "Hermie, turn on the lights.",
+      "positive": true,
+      "positive_for": [
+        "Hermie"
+      ]
+    },
+    {
+      "text": "Bernie is on the phone.",
+      "positive": false
+    },
+    {
+      "text": "Hermie.",
+      "positive": true,
+      "positive_for": [
+        "Hermie"
+      ],
+      "instruction": "Lean back slightly; keep your usual pronunciation."
+    },
+    {
+      "text": "Can you hear me?",
+      "positive": false
+    },
+    {
+      "text": "Hermie, are you there?",
+      "positive": true,
+      "positive_for": [
+        "Hermie"
+      ]
+    },
+    {
+      "text": "The hermit crab is hiding.",
+      "positive": false
+    },
+    {
+      "text": "Hermie.",
+      "positive": true,
+      "positive_for": [
+        "Hermie"
+      ],
+      "instruction": "Slightly quicker, as if calling across the room."
+    },
+    {
+      "text": "Herman fixed the car.",
+      "positive": false
+    },
+    {
+      "text": "Hey Hermie.",
+      "positive": true,
+      "positive_for": [
+        "Hermie",
+        "Hey Hermie"
+      ]
+    },
+    {
+      "text": "The weather looks nice today.",
+      "positive": false
+    },
+    {
+      "text": "Okay Hermie, play some music.",
+      "positive": true,
+      "positive_for": [
+        "Hermie"
+      ]
+    },
+    {
+      "text": "Turn on the lights.",
+      "positive": false
+    }
+  ],
+  "clips": [
+    {
+      "index": 0,
+      "file": "01.flac",
+      "prompt": "Hermie.",
+      "positive": true,
+      "positive_for": [
+        "Hermie"
+      ],
+      "split": "test",
+      "group": "hermie-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "b9c0eb57f7869e92bc59b81b55632d81178f4c584dd4e3bfeb4caceb87e4f09c",
+      "bytes": 11787,
+      "seconds": 1.2,
+      "original_wav_sha256": "0f48b0e7feccdf0a00379e6fc43b1ef3c9b5b07a360d682f9d088bab50f13a30"
+    },
+    {
+      "index": 1,
+      "file": "02.flac",
+      "prompt": "Hermes, are you there?",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "hermie-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "2aa370871db2f588fbcea4dbb8361a74b8e8f7bae67c82164afbffe81c6fd100",
+      "bytes": 31165,
+      "seconds": 2.56,
+      "original_wav_sha256": "f0c4c6f63bff8249250ab8be65004f3a350b59800fa927360584ec19c06c095c"
+    },
+    {
+      "index": 2,
+      "file": "03.flac",
+      "prompt": "Hermie.",
+      "positive": true,
+      "positive_for": [
+        "Hermie"
+      ],
+      "split": "test",
+      "group": "hermie-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "3182fd1610531ac509c788386c47d3fcacfc98e0f6537328592d899e9b218f5f",
+      "bytes": 22420,
+      "seconds": 2.32,
+      "original_wav_sha256": "1bb02f779bca302c103846feaf6cf70f5821b74f85bc43b82d51e5d13e144f9e"
+    },
+    {
+      "index": 3,
+      "file": "04.flac",
+      "prompt": "Henry, come here.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "hermie-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "8fae569d02c1938a42c85cf0919c66a06fb93d58d8626d78ff65f8a769a6d052",
+      "bytes": 30803,
+      "seconds": 2.8,
+      "original_wav_sha256": "b26c2935a8683968a4c3665aa749d9810b3e5d6acd769cfbce766f0541a55ca1"
+    },
+    {
+      "index": 4,
+      "file": "05.flac",
+      "prompt": "Hermie, what time is it?",
+      "positive": true,
+      "positive_for": [
+        "Hermie"
+      ],
+      "split": "test",
+      "group": "hermie-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "f1f819fd8724c4458e7dc083da411214dc7574343d25d39c9eb7d6c767aa1e52",
+      "bytes": 35731,
+      "seconds": 2.96,
+      "original_wav_sha256": "dc6fb139611f4883620a80364ac06a8b71b1abed47fb12907bce0bdad109f602"
+    },
+    {
+      "index": 5,
+      "file": "06.flac",
+      "prompt": "Ernie, look at this.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "hermie-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "074e019385c8e39935ecdc541f2d96de099f35a71bd410412243b87ebb26b4a5",
+      "bytes": 32797,
+      "seconds": 2.48,
+      "original_wav_sha256": "fb0a9b9042d5faf23a997c0eae13e0137811330663eaba864eed8a66a15c2e78"
+    },
+    {
+      "index": 6,
+      "file": "07.flac",
+      "prompt": "Hermie.",
+      "positive": true,
+      "positive_for": [
+        "Hermie"
+      ],
+      "split": "test",
+      "group": "hermie-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "a76f3ced65623e8f1e1bebf198457210221252c0d4556561791cce8b36c96ea4",
+      "bytes": 19719,
+      "seconds": 1.76,
+      "original_wav_sha256": "1d4c3f0190d7bff12a902c7ee064ab54c5169670cd5aec15f22ffb3abb4d8b40"
+    },
+    {
+      "index": 7,
+      "file": "08.flac",
+      "prompt": "Harry, turn on the lights.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "hermie-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "ea63d83ffa0a3678087033637fa3b645044aabd1a80dd6067c4f0d0ce62fb7be",
+      "bytes": 30745,
+      "seconds": 2.24,
+      "original_wav_sha256": "09e01e88d14514b5ff84fff575707523fe071dc9471e59893fdba585a7feedb8"
+    },
+    {
+      "index": 8,
+      "file": "09.flac",
+      "prompt": "Hermie, turn on the lights.",
+      "positive": true,
+      "positive_for": [
+        "Hermie"
+      ],
+      "split": "test",
+      "group": "hermie-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "f20a54fdd2c5bafd68ebf4e0c4095391d6d6d0d890427fbabe379e3ae1e6b8f0",
+      "bytes": 32709,
+      "seconds": 2.24,
+      "original_wav_sha256": "32eaf24236b1a57af6fd4ca61b6d2402651c6aabf13041551404e43417dbaa8e"
+    },
+    {
+      "index": 9,
+      "file": "10.flac",
+      "prompt": "Bernie is on the phone.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "hermie-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "cd6370e487f971aac7069729d9802981f2d82398173fe431226ef1c45c761a3f",
+      "bytes": 31276,
+      "seconds": 2.32,
+      "original_wav_sha256": "2011397abfe824e6ceca1453747b6c8eb26ecef689d7793ac5c99b18846d5424"
+    },
+    {
+      "index": 10,
+      "file": "11.flac",
+      "prompt": "Hermie.",
+      "positive": true,
+      "positive_for": [
+        "Hermie"
+      ],
+      "split": "test",
+      "group": "hermie-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "5923cba4b7e670ccaa689ee8eac7d9230dbb44d00659e042f8518eb7cd7839ac",
+      "bytes": 18010,
+      "seconds": 1.6,
+      "original_wav_sha256": "86448637c9da25eb149dffab4bf7b534ac1cd215b29b0b3853c79573631875dd"
+    },
+    {
+      "index": 11,
+      "file": "12.flac",
+      "prompt": "Can you hear me?",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "hermie-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "a6a1bada12f0f242d8ec756befbc1364ef4936de104b38c9d44fb4e2517f1828",
+      "bytes": 23800,
+      "seconds": 1.92,
+      "original_wav_sha256": "6ba047a38e64fe4951f442424df6632a36a528aa08d1713b678918fe1e864929"
+    },
+    {
+      "index": 12,
+      "file": "13.flac",
+      "prompt": "Hermie, are you there?",
+      "positive": true,
+      "positive_for": [
+        "Hermie"
+      ],
+      "split": "test",
+      "group": "hermie-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "5d211b2804ce4d20b08ba8263bece1d64ac3bb9a7a226fdb35fd43f73436ee18",
+      "bytes": 28821,
+      "seconds": 2.24,
+      "original_wav_sha256": "696b8f4ea8d8ab4c7ae06073bba8f01aac4b5649d8de766596954091b7fe1c87"
+    },
+    {
+      "index": 13,
+      "file": "14.flac",
+      "prompt": "The hermit crab is hiding.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "hermie-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "b9064ed27db84c475e1c54012e857207d2a0d36ef1cf61abdbc2c7cd644d6cbb",
+      "bytes": 35167,
+      "seconds": 2.48,
+      "original_wav_sha256": "8c0dabc31cba4de9b876cc225b37e89bddc8d3f671dbfc2ea5da0999b1c44678"
+    },
+    {
+      "index": 14,
+      "file": "15.flac",
+      "prompt": "Hermie.",
+      "positive": true,
+      "positive_for": [
+        "Hermie"
+      ],
+      "split": "test",
+      "group": "hermie-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "9701f1d06a031b3081fb5540ab83f38fa7fc47b51e24acc80b9c5ca3dbc34971",
+      "bytes": 20516,
+      "seconds": 1.84,
+      "original_wav_sha256": "951c240a6c8f4805374e96bfa55b66860de99343b73b16dab1f0b4d9ac405535"
+    },
+    {
+      "index": 15,
+      "file": "16.flac",
+      "prompt": "Herman fixed the car.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "hermie-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "01baced77d1701e5762db61860bf4afb48dc69a60bd3d9ab72e73d53f9c162e4",
+      "bytes": 31973,
+      "seconds": 2.32,
+      "original_wav_sha256": "15dfc1699524725465a81a3da6c9846b77499cd8d3faab3f8ab313c2166627a9"
+    },
+    {
+      "index": 16,
+      "file": "17.flac",
+      "prompt": "Hey Hermie.",
+      "positive": true,
+      "positive_for": [
+        "Hermie",
+        "Hey Hermie"
+      ],
+      "split": "test",
+      "group": "hermie-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "5dce5792bb58cc418c5463f7888af610594d1f3ae5b4cada200619d6daba4c53",
+      "bytes": 19795,
+      "seconds": 1.6,
+      "original_wav_sha256": "31ee3b210efca40aa4093659efab2bc9ed6c0d778a6b247ba85e9c0a1d57f46d"
+    },
+    {
+      "index": 17,
+      "file": "18.flac",
+      "prompt": "The weather looks nice today.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "hermie-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "a074d5bf2c592c2a366e357e8707960f749eba4786d9f37b8e417df356291c18",
+      "bytes": 35867,
+      "seconds": 2.56,
+      "original_wav_sha256": "133f926d9a54bf80e2c64950a6c7c31cd0ba57360e299230dafad07b7f875f96"
+    },
+    {
+      "index": 18,
+      "file": "19.flac",
+      "prompt": "Okay Hermie, play some music.",
+      "positive": true,
+      "positive_for": [
+        "Hermie"
+      ],
+      "split": "test",
+      "group": "hermie-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "08a4e8d04b9ae1f48c30c54c20573c2a112be64f5f6a5375f9a743d041c7819a",
+      "bytes": 38487,
+      "seconds": 2.64,
+      "original_wav_sha256": "b0239bcd8d905ee5aa46e62706776d94830de3ce5cbb2a983468cd4e6ad858bc"
+    },
+    {
+      "index": 19,
+      "file": "20.flac",
+      "prompt": "Turn on the lights.",
+      "positive": false,
+      "positive_for": [],
+      "split": "test",
+      "group": "hermie-bare-2026-11-13",
+      "speaker": "repository-owner",
+      "sha256": "725e0a8aaeecad5e4c2ab3e72db91811b08064e3d2b10394d29a50ad5d2ebecc",
+      "bytes": 30643,
+      "seconds": 2.24,
+      "original_wav_sha256": "e3517209fc8a752e2cbffdd82f734d32830d7e27ae7711e61a7dd8dedfad4b68"
+    }
+  ],
+  "label_profiles": {
+    "hermie_bare": {
+      "positive_indices": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18
+      ],
+      "note": "Phrase detection: any utterance containing Hermie, including Hey/Okay Hermie, is positive."
+    }
+  },
+  "limitations": [
+    "One speaker, one session; twenty clips describe this voice and room, not general accuracy.",
+    "Prompt labels describe intended speech; no transcription was performed.",
+    "Decoded FLAC samples equal the original browser WAV PCM exactly; original WAV hashes are recorded."
+  ]
+}
