@@ -56,5 +56,48 @@ class RecorderTest(unittest.TestCase):
         self.assertEqual(len(server.save_clip(self.directory, 0, pcm(3).tobytes())["clips"]), 1)
 
 
+class EnrolmentTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.directory = Path(self.tmp.name) / "session"
+        self.takes = server.ROOT / "takes/hey-arya-enrolment.json"
+
+    def test_the_enrolment_list_is_short_labelled_takes(self):
+        meta, takes = server.load_takes(self.takes)
+        self.assertEqual(meta["purpose"], "training-enrolment")
+        self.assertTrue(all(t["max_seconds"] <= 5 and t["instruction"] for t in takes))
+        self.assertTrue(any(t["positive"] for t in takes) and any(not t["positive"] for t in takes))
+        self.assertTrue(all("Hey Arya" in t["positive_for"] for t in takes if t["text"] == "Hey Arya."))
+
+    def test_clips_carry_their_take_labels(self):
+        server.open_session(self.directory, "desk", self.takes)
+        session = server.save_clip(self.directory, 0, pcm(2).tobytes())
+        self.assertEqual(session["purpose"], "training-enrolment")
+        self.assertEqual(session["takes"], "takes/hey-arya-enrolment.json")
+        self.assertEqual(session["clips"][0]["positive_for"], ["Hey Arya", "Arya"])
+        self.assertNotIn("training", session)
+
+    def test_a_take_list_cannot_change_mid_session(self):
+        server.open_session(self.directory, "desk", self.takes)
+        with self.assertRaisesRegex(ValueError, "pass that --takes"):
+            server.open_session(self.directory)
+
+    def test_the_grant_is_recorded_once_and_never_replaced(self):
+        import datetime
+        day = datetime.date(2026, 12, 4)
+        server.open_session(self.directory, "desk", self.takes)
+        session = server.open_session(self.directory, "", self.takes, " I grant training use. ", day)
+        self.assertEqual(session["training"], {"granted": True, "statement": "I grant training use.",
+                                               "granted_on": "2026-12-04"})
+        server.open_session(self.directory, "", self.takes, "I grant training use.")
+        with self.assertRaisesRegex(ValueError, "never replaced"):
+            server.open_session(self.directory, "", self.takes, "Something else.")
+
+    def test_test_sessions_cannot_carry_a_grant(self):
+        with self.assertRaisesRegex(ValueError, "training-enrolment"):
+            server.open_session(self.directory, "desk", None, "I grant training use.")
+
+
 if __name__ == "__main__":
     unittest.main()

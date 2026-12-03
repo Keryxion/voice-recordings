@@ -15,3 +15,21 @@ One directory per recording session. Each holds the takes as mono 16 kHz
   ]
 }
 ```
+
+An enrolment session also names its take list, purpose and target, and each
+clip carries the take's labels. The `training` grant is present only when the
+owner gave one:
+
+```json
+{
+  "id": "hey-arya-enrolment-2026-12-04",
+  "takes": "takes/hey-arya-enrolment.json",
+  "purpose": "training-enrolment",
+  "target": "Hey Arya",
+  "training": {"granted": true, "statement": "…", "granted_on": "2026-12-04"},
+  "clips": [
+    {"index": 0, "take": "hey-arya-01", "prompt": "Hey Arya.", "positive": true,
+     "positive_for": ["Hey Arya", "Arya"], "file": "01-hey-arya-01.flac", "…": "…"}
+  ]
+}
+```

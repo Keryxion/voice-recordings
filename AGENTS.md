@@ -8,6 +8,8 @@ and the recorder that makes them.
   with the session's `manifest.json`. Do not use lossy compression or reduce
   the sample precision.
 - Do not edit, trim or re-encode a committed recording. Record a new session.
+- Only a session whose manifest holds the owner's `training` grant may be used
+  to train models. Never write or extend a grant for the owner.
 - Tests in other repositories read these files from a local checkout. Keep
   take ids in `takes.json` stable once recordings use them.
 
