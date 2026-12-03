@@ -1,0 +1,352 @@
+{
+  "id": "hey-sakura-owner-eval-2026-12-03",
+  "takes": "takes/hey-sakura-owner-evaluation.json",
+  "purpose": "owner-evaluation",
+  "target": "Hey Sakura",
+  "capture": {
+    "sample_rate": 16000,
+    "channels": 1,
+    "echo_cancellation": true,
+    "noise_suppression": false,
+    "auto_gain_control": true
+  },
+  "notes": "Held-out Hey Sakura evaluation. Browser microphone selected by owner.",
+  "clips": [
+    {
+      "index": 0,
+      "take": "take-01",
+      "prompt": "Hey Sakura.",
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ],
+      "file": "01-take-01.flac",
+      "seconds": 1.76,
+      "bytes": 21328,
+      "split": "test",
+      "sha256": "4d5d5c4125e2d0b94376cb067537b79177999b5ae3b932aa2326bdb4300abed0"
+    },
+    {
+      "index": 1,
+      "take": "take-02",
+      "prompt": "Hey Sarah.",
+      "positive": false,
+      "file": "02-take-02.flac",
+      "seconds": 1.6,
+      "bytes": 20280,
+      "split": "test",
+      "sha256": "72b697bda1bbd5e6c3d61b8e8311f9f8471b413fc6a020c2ca00385edede6be7"
+    },
+    {
+      "index": 2,
+      "take": "take-03",
+      "prompt": "Hey Sakura, are you listening?",
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ],
+      "file": "03-take-03.flac",
+      "seconds": 2.8,
+      "bytes": 36811,
+      "split": "test",
+      "sha256": "0e0fa8ddc90fdf6852bdfec9d4643a2fa73c168b09d66ecc43e26e8be690348d"
+    },
+    {
+      "index": 3,
+      "take": "take-04",
+      "prompt": "Can you secure the gate?",
+      "positive": false,
+      "file": "04-take-04.flac",
+      "seconds": 2.32,
+      "bytes": 31351,
+      "split": "test",
+      "sha256": "1f555b6ad4c7431f1b995d50b12bfb1b701efbef85ea1d9ff4397304a84f5c87"
+    },
+    {
+      "index": 4,
+      "take": "take-05",
+      "prompt": "Hey Sakura, how cold is it outside?",
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ],
+      "file": "05-take-05.flac",
+      "seconds": 2.8,
+      "bytes": 40375,
+      "split": "test",
+      "sha256": "abbf7c13cdb9a7b67da76c3e4a3f4f26c1e31aadf244ba5a85e214873c333efa"
+    },
+    {
+      "index": 5,
+      "take": "take-06",
+      "prompt": "Hey Laura, come here.",
+      "positive": false,
+      "file": "06-take-06.flac",
+      "seconds": 2.16,
+      "bytes": 27622,
+      "split": "test",
+      "sha256": "fc61d84552652416df563aa7184624fea586e2904be6290875d999745bb8154d"
+    },
+    {
+      "index": 6,
+      "take": "take-07",
+      "prompt": "Hey Sakura.",
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ],
+      "file": "07-take-07.flac",
+      "seconds": 1.68,
+      "bytes": 21325,
+      "split": "test",
+      "sha256": "cef22303ba21ed20e9b98e3b5177e526aaf7ea5224f3a5b6377ad8d8068aaf93"
+    },
+    {
+      "index": 7,
+      "take": "take-08",
+      "prompt": "Sakura.",
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ],
+      "file": "08-take-08.flac",
+      "seconds": 1.68,
+      "bytes": 19837,
+      "split": "test",
+      "sha256": "052d4dc0780b6a865bd7e31fb44e80bc6da6031c7b3713521a4c49bba84d8f3e"
+    },
+    {
+      "index": 8,
+      "take": "take-09",
+      "prompt": "Hey Sakura, dim the hallway lights.",
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ],
+      "file": "09-take-09.flac",
+      "seconds": 2.56,
+      "bytes": 38148,
+      "split": "test",
+      "sha256": "a0f9025f523babe47a9b3acbc148e01fc8d5dee8bc229365c8224a6d59837f1a"
+    },
+    {
+      "index": 9,
+      "take": "take-10",
+      "prompt": "They saw her by the door.",
+      "positive": false,
+      "file": "10-take-10.flac",
+      "seconds": 1.84,
+      "bytes": 26011,
+      "split": "test",
+      "sha256": "31e7e9363cd640e482459ad1731b5abb0341ade1e79344e12a80bd06e65b3418"
+    },
+    {
+      "index": 10,
+      "take": "take-11",
+      "prompt": "Hey Sakura, remind me to water the plants.",
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ],
+      "file": "11-take-11.flac",
+      "seconds": 2.8,
+      "bytes": 40592,
+      "split": "test",
+      "sha256": "d3aac70a10cfff5fd3e051b6a6f3a7911fcf8a448ae76a89c300ee3c4ed602ea"
+    },
+    {
+      "index": 11,
+      "take": "take-12",
+      "prompt": "Hey Aurora.",
+      "positive": false,
+      "file": "12-take-12.flac",
+      "seconds": 1.76,
+      "bytes": 21973,
+      "split": "test",
+      "sha256": "bded8e67a0f289ac141ed89abec27f844899b9e8b02947b4eff3104e49aa4f5e"
+    },
+    {
+      "index": 12,
+      "take": "take-13",
+      "prompt": "Hey Sakura.",
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ],
+      "file": "13-take-13.flac",
+      "seconds": 1.76,
+      "bytes": 21564,
+      "split": "test",
+      "sha256": "f06c0e41c5a7649034d3bfcda44d485607a608452510bbfd3d34cb55365d7a65"
+    },
+    {
+      "index": 13,
+      "take": "take-14",
+      "prompt": "Say it a little slower.",
+      "positive": false,
+      "file": "14-take-14.flac",
+      "seconds": 1.84,
+      "bytes": 26532,
+      "split": "test",
+      "sha256": "f7796ad41764b3843723aea8406a340392f075fe98fbda8f9e054dd3f6985645"
+    },
+    {
+      "index": 14,
+      "take": "take-15",
+      "prompt": "Hey Sakura, is the garage closed?",
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ],
+      "file": "15-take-15.flac",
+      "seconds": 2.4,
+      "bytes": 37752,
+      "split": "test",
+      "sha256": "3cedba938510e46d137696dd66819046d1ad34a67cd3007f9684a966a984e1ab"
+    },
+    {
+      "index": 15,
+      "take": "take-16",
+      "prompt": "We need a secure connection.",
+      "positive": false,
+      "file": "16-take-16.flac",
+      "seconds": 2.4,
+      "bytes": 36401,
+      "split": "test",
+      "sha256": "543f1c132e8d538e5ed7c2f29b73554f52a67f1f3ab29fb77b2bfc9282d9534c"
+    },
+    {
+      "index": 16,
+      "take": "take-17",
+      "prompt": "Hey Sakura, are you listening?",
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ],
+      "file": "17-take-17.flac",
+      "seconds": 2.8,
+      "bytes": 36322,
+      "split": "test",
+      "sha256": "8070dd11bb7e4385d31dd1518e720b902f091d3b566e24d4b09406b64357f6c0"
+    },
+    {
+      "index": 17,
+      "take": "take-18",
+      "prompt": "Sarah, are you listening?",
+      "positive": false,
+      "file": "18-take-18.flac",
+      "seconds": 2.24,
+      "bytes": 32858,
+      "split": "test",
+      "sha256": "b29bbff626c64d4c00e990ef048bc9e6528d57a402f172c4e4034630c4df0efd"
+    },
+    {
+      "index": 18,
+      "take": "take-19",
+      "prompt": "Hey Sakura.",
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ],
+      "file": "19-take-19.flac",
+      "seconds": 2.0,
+      "bytes": 25234,
+      "split": "test",
+      "sha256": "d411614f2a2db7f261ee478e2d9e4cc9a905a88614cd82e05fe07787c059f7f7"
+    },
+    {
+      "index": 19,
+      "take": "take-20",
+      "prompt": "Sakura, is the window open?",
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ],
+      "file": "20-take-20.flac",
+      "seconds": 2.32,
+      "bytes": 32216,
+      "split": "test",
+      "sha256": "daf55a02380a2a0e03aab745065306b8f3bd672486e39b1a0d1feb268a259c03"
+    },
+    {
+      "index": 20,
+      "take": "take-21",
+      "prompt": "Hey Sakura, play the next song.",
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ],
+      "file": "21-take-21.flac",
+      "seconds": 2.08,
+      "bytes": 32653,
+      "split": "test",
+      "sha256": "f2db739b0edfed33d75c4ab670f1580560b1956f2a9e1b5051e5d5edb955c3b0"
+    },
+    {
+      "index": 21,
+      "take": "take-22",
+      "prompt": "Hey, look over there.",
+      "positive": false,
+      "file": "22-take-22.flac",
+      "seconds": 1.68,
+      "bytes": 24608,
+      "split": "test",
+      "sha256": "d338d5bd49ebd177f8c2ffc4f7637e2c86d2a2079f04ecf98fe49cd132a08a7a"
+    },
+    {
+      "index": 22,
+      "take": "take-23",
+      "prompt": "Hey Sakura, when does the timer end?",
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ],
+      "file": "23-take-23.flac",
+      "seconds": 2.88,
+      "bytes": 43789,
+      "split": "test",
+      "sha256": "e5055d0cdd1b55aec0d91c891463b2b375b347b8aae68a5864afba40f0b87e82"
+    },
+    {
+      "index": 23,
+      "take": "take-24",
+      "prompt": "The cherry blossoms are out.",
+      "positive": false,
+      "file": "24-take-24.flac",
+      "seconds": 1.92,
+      "bytes": 29568,
+      "split": "test",
+      "sha256": "79bcbb79ebaeaea462ac657496d02729096698febcc8ff1606447cb0d231e839"
+    }
+  ],
+  "label_profiles": {
+    "hey-sakura": {
+      "positive_indices": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22
+      ]
+    }
+  }
+}
