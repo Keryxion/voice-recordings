@@ -29,26 +29,6 @@
   ],
   "clips": [
     {
-      "index": 0,
-      "file": "bcea0553a54278562d53bc9e1491f43ff5b02690e6b3267277e0cd16c831da76.flac",
-      "prompt": "Hey Arya.",
-      "positive": false,
-      "positive_for": [
-        "Hey Arya",
-        "Arya"
-      ],
-      "seconds": 8.88,
-      "sources": [
-        "20261110-073509"
-      ],
-      "sha256": "db04f192a016aedb32dcf96fca1a886f17b9ea4ee2aed1add51b265721b06db5",
-      "bytes": 134668,
-      "split": "test",
-      "group": "20261110-073509",
-      "speaker": "repository-owner",
-      "original_wav_sha256": "bcea0553a54278562d53bc9e1491f43ff5b02690e6b3267277e0cd16c831da76"
-    },
-    {
       "index": 1,
       "file": "ae61d52697999fccef16e56320aadb76ee736be695f742c299c0f7f29bb462e8.flac",
       "prompt": "The weather looks nice today.",
@@ -828,7 +808,8 @@
     "Source exercise positive flags were Arya-relative; explicit positive_for labels govern this combined bank.",
     "Prompt labels describe intended speech; no new transcription was performed.",
     "The missing complete 49-clip all-word bank is not recreated or claimed recovered.",
-    "After repeated evaluation, this is a regression set rather than an untouched final accuracy test."
+    "After repeated evaluation, this is a regression set rather than an untouched final accuracy test.",
+    "Clip 0 (8.88 s \"Hey Arya.\" take from 20261110-073509) was deleted on 2026-12-03 at the owner's request as unusable; its original WAV remains in the voice-recording-bank-2026-11-11 release."
   ],
   "original_release_manifest": {
     "schema_version": 1,
