@@ -40,13 +40,8 @@ def write_manifest(directory, session):
     pending.replace(directory / "manifest.json")
 
 
-def open_session(directory, notes="", takes_file=None, grant=None, today=None):
-    """Create the session's manifest, or resume the one already there.
-
-    A session records its take list. A training-enrolment list stores the
-    owner's own training grant (``grant``) when given, now or on a later
-    resume; without one the session is not training material.
-    """
+def open_session(directory, notes="", takes_file=None):
+    """Create the session's manifest, or resume the one already there. A session records its take list."""
     takes_file = Path(takes_file or DEFAULT_TAKES).resolve()
     relative = takes_file.relative_to(ROOT).as_posix()
     meta, _ = load_takes(takes_file)
@@ -60,17 +55,6 @@ def open_session(directory, notes="", takes_file=None, grant=None, today=None):
     session = json.loads((directory / "manifest.json").read_text())
     if session.get("takes", DEFAULT_TAKES.relative_to(ROOT).as_posix()) != relative:
         raise ValueError(f"Session {session['id']} was recorded with {session.get('takes', 'takes.json')}; pass that --takes")
-    if grant is not None:
-        if meta.get("purpose") != "training-enrolment":
-            raise ValueError("Only a training-enrolment take list can carry a training grant")
-        if not grant.strip():
-            raise ValueError("The training grant needs the owner's own words")
-        if "training" in session and session["training"]["statement"] != grant.strip():
-            raise ValueError("This session already has a different training grant; it is never replaced")
-        if "training" not in session:
-            session["training"] = {"granted": True, "statement": grant.strip(),
-                                   "granted_on": (today or datetime.date.today()).isoformat()}
-            write_manifest(directory, session)
     return session
 
 
@@ -159,8 +143,6 @@ def main():
     p.add_argument("--notes", default="", help="Microphone/device, room, distance and background noise")
     p.add_argument("--takes", type=Path, default=DEFAULT_TAKES,
                    help="Take list to record (default: takes.json; e.g. takes/hey-arya-enrolment.json)")
-    p.add_argument("--training-grant",
-                   help="Training-enrolment sessions only: the owner's own words granting training use")
     p.add_argument("--public-host", help="Host name the recorder is opened under from other machines, over HTTPS")
     p.add_argument("--cert", type=Path, help="TLS certificate for --public-host")
     p.add_argument("--key", type=Path, help="TLS private key for --public-host")
@@ -188,7 +170,7 @@ def main():
     if directory.parent != ROOT / "recordings":
         p.error("--session is one directory name")
     try:
-        open_session(directory, args.notes, args.takes, args.training_grant)
+        open_session(directory, args.notes, args.takes)
     except ValueError as error:
         p.error(str(error))
     takes = session_takes(directory)

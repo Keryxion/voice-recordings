@@ -1,7 +1,7 @@
 {
   "purpose": "training-enrolment",
   "target": "Hey Arya",
-  "description": "Short owner-voice clips for training Hey Arya models. Training use needs the owner's own grant (--training-grant); without it the session is evaluation-only.",
+  "description": "Short owner-voice clips for training Hey Arya models.",
   "takes": [
     {
       "id": "hey-arya-01",

@@ -76,27 +76,11 @@ class EnrolmentTest(unittest.TestCase):
         self.assertEqual(session["purpose"], "training-enrolment")
         self.assertEqual(session["takes"], "takes/hey-arya-enrolment.json")
         self.assertEqual(session["clips"][0]["positive_for"], ["Hey Arya", "Arya"])
-        self.assertNotIn("training", session)
 
     def test_a_take_list_cannot_change_mid_session(self):
         server.open_session(self.directory, "desk", self.takes)
         with self.assertRaisesRegex(ValueError, "pass that --takes"):
             server.open_session(self.directory)
-
-    def test_the_grant_is_recorded_once_and_never_replaced(self):
-        import datetime
-        day = datetime.date(2026, 12, 4)
-        server.open_session(self.directory, "desk", self.takes)
-        session = server.open_session(self.directory, "", self.takes, " I grant training use. ", day)
-        self.assertEqual(session["training"], {"granted": True, "statement": "I grant training use.",
-                                               "granted_on": "2026-12-04"})
-        server.open_session(self.directory, "", self.takes, "I grant training use.")
-        with self.assertRaisesRegex(ValueError, "never replaced"):
-            server.open_session(self.directory, "", self.takes, "Something else.")
-
-    def test_test_sessions_cannot_carry_a_grant(self):
-        with self.assertRaisesRegex(ValueError, "training-enrolment"):
-            server.open_session(self.directory, "desk", None, "I grant training use.")
 
 
 if __name__ == "__main__":

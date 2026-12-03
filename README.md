@@ -59,8 +59,8 @@ Point the proxy at port 8792 and open `https://recorder.example.net/?key=<key>`.
 
 ## Record training enrolment
 
-Wake-word models never train on test takes. To give them your real voice,
-record a separate enrolment session from a labelled list of short clips:
+To give wake-word models your real voice, record a session from a labelled
+list of short clips:
 
 ```sh
 .venv/bin/python recorder/server.py --takes takes/hey-arya-enrolment.json \
@@ -69,19 +69,8 @@ record a separate enrolment session from a labelled list of short clips:
 
 Each clip keeps its take's `positive` and `positive_for` labels. Record
 several sessions in different rooms, distances and microphones; describe each
-with `--notes`.
-
-A session is training material only once you grant it, in your own words:
-
-```sh
-.venv/bin/python recorder/server.py --takes takes/hey-arya-enrolment.json \
-  --session hey-arya-enrolment-2026-12-04 --training-grant "<your statement>"
-```
-
-That stores `"training": {"granted": true, "statement", "granted_on"}` in the
-session manifest. A grant is never replaced, and test take lists cannot carry
-one. Keryxion/wakeword-training copies the granted session into
-`fixtures/recorded/` and trains from that copy; it never scores it.
+with `--notes`. Keryxion/wakeword-training copies the session into
+`fixtures/recorded/` as training data.
 
 ## Use the recordings in tests
 
