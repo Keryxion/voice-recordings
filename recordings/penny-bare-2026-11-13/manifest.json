@@ -156,7 +156,6 @@
       "split": "test",
       "group": "penny-bare-2026-11-13",
       "speaker": "repository-owner",
-      "sha256": "a9bf945e32398f1b9f8f94de1da72a9081a60aa8911d18342cd49fb806de28ca",
       "bytes": 21429,
       "seconds": 1.84,
       "original_wav_sha256": "c5b7d0c47415caa2273b4c203266c4faa01a64b225849c52573b66bc2bdc63cd"
@@ -170,7 +169,6 @@
       "split": "test",
       "group": "penny-bare-2026-11-13",
       "speaker": "repository-owner",
-      "sha256": "e3dcfc0c93cc8b0ea53528b284c55939312e39ced4d24f0f0e9859a133cfd916",
       "bytes": 37555,
       "seconds": 2.48,
       "original_wav_sha256": "d356648c9bfbe1a05988b4f672273595b06d5b1ef504d16ad3283a696a40ad26"
@@ -186,7 +184,6 @@
       "split": "test",
       "group": "penny-bare-2026-11-13",
       "speaker": "repository-owner",
-      "sha256": "cb2384b3e9db270ca970bbdd2728fdf165e83b1272ec33f84080d581fb41bbc6",
       "bytes": 19609,
       "seconds": 1.68,
       "original_wav_sha256": "439d3735be6d14d12f550a6c03772328d56b774cfcdacb3488abc39d2b2f857c"
@@ -200,7 +197,6 @@
       "split": "test",
       "group": "penny-bare-2026-11-13",
       "speaker": "repository-owner",
-      "sha256": "b2f0fd5fe4e060d6a540c69477d440c090787def401c144fae02d61e6167faef",
       "bytes": 30928,
       "seconds": 2.48,
       "original_wav_sha256": "27456577668c970bdb6ff303a582d503f894c5eb36df26a0f5bcb5964448a665"
@@ -216,7 +212,6 @@
       "split": "test",
       "group": "penny-bare-2026-11-13",
       "speaker": "repository-owner",
-      "sha256": "81cf8498fea56cce556c7695360bbdb0648f9fda6fc8d4ffe7372dfc0d1e95bb",
       "bytes": 30523,
       "seconds": 2.08,
       "original_wav_sha256": "9b63a2602f7aefe235b8ea00250b5e955aaf9310ed6f4d4029cc48098784ea9f"
@@ -230,7 +225,6 @@
       "split": "test",
       "group": "penny-bare-2026-11-13",
       "speaker": "repository-owner",
-      "sha256": "f422c51b6035f25c33649477e31f50ceefb35e2221cb032c28058521c2e9a09e",
       "bytes": 30989,
       "seconds": 2.08,
       "original_wav_sha256": "77bb6a967ff8eef79dc9e3f1b464625e84e2dde82f4cbf5d2fe9f4a2f06a6959"
@@ -246,7 +240,6 @@
       "split": "test",
       "group": "penny-bare-2026-11-13",
       "speaker": "repository-owner",
-      "sha256": "f23a2be65eebe9028aecf8af743a603e06cdc3de2001011eead581b17f7726b6",
       "bytes": 18350,
       "seconds": 1.52,
       "original_wav_sha256": "0acf9abe54b1ac7fc1760a2813e184be316f8c22e89044fea51253b70937f338"
@@ -260,7 +253,6 @@
       "split": "test",
       "group": "penny-bare-2026-11-13",
       "speaker": "repository-owner",
-      "sha256": "cf6e1bab0fc449ffce82d2ad90542901ddbb28c52bb44b6e17a780c6e538a6d3",
       "bytes": 34623,
       "seconds": 2.4,
       "original_wav_sha256": "4bf69cb564bb0581dbd1891487d0a067ef27b6d1f5d263af44db4f49ea17c91c"
@@ -276,7 +268,6 @@
       "split": "test",
       "group": "penny-bare-2026-11-13",
       "speaker": "repository-owner",
-      "sha256": "bef6a50e89bfba153c2164e2b5a11a9c49ca48714592f5f4e39a328a1fd554d9",
       "bytes": 34299,
       "seconds": 2.32,
       "original_wav_sha256": "663d9e4d8793237e9dd2d8fa4089cb494964f4bf70336e890450f125f9c5eae2"
@@ -290,7 +281,6 @@
       "split": "test",
       "group": "penny-bare-2026-11-13",
       "speaker": "repository-owner",
-      "sha256": "436675d3dd0d15fca181613cf3b6d985a02c46a370309f39e36b6ae7a4c92780",
       "bytes": 27307,
       "seconds": 2.08,
       "original_wav_sha256": "0d0e44100078eed1965735041b7df0e2d67b6a3c2e467e4547ec9a9bf11c6b2b"
@@ -306,7 +296,6 @@
       "split": "test",
       "group": "penny-bare-2026-11-13",
       "speaker": "repository-owner",
-      "sha256": "b385300669b7bdabf18e7bd6eec89498dc481db4e638c560de42c0931d00ddfa",
       "bytes": 18638,
       "seconds": 1.52,
       "original_wav_sha256": "124f08882fc3ce9c5a7cf138f460e41ac899935e1f1ef106286a87bcf82a6235"
@@ -320,7 +309,6 @@
       "split": "test",
       "group": "penny-bare-2026-11-13",
       "speaker": "repository-owner",
-      "sha256": "cfb0013b15197cc9c5709c15614ea99e2d6be8b8b600b1febdabc6e7791275dd",
       "bytes": 38688,
       "seconds": 2.64,
       "original_wav_sha256": "c56da4a87c92280412a70f677e1fb123645056ff17f652d7648291967988aacb"
@@ -336,7 +324,6 @@
       "split": "test",
       "group": "penny-bare-2026-11-13",
       "speaker": "repository-owner",
-      "sha256": "2d2407a15d3e6ce60b9858b7d3bb4c7b65047a65e3cb9fcf30970a3f5ced1f46",
       "bytes": 26881,
       "seconds": 1.92,
       "original_wav_sha256": "ac0a760cae3070695a0febf74992a9e3f7f79c4db4f81e3b1495b1ff77a03ddc"
@@ -350,7 +337,6 @@
       "split": "test",
       "group": "penny-bare-2026-11-13",
       "speaker": "repository-owner",
-      "sha256": "6e6942355b2799bb86ce021cabad571ea6ffcf615f2f4774146a0517041a9e4a",
       "bytes": 29910,
       "seconds": 2.16,
       "original_wav_sha256": "e364d23242d3db54dae55a29e4d61320670696c8dece9278101f0b1c7a3d5477"
@@ -366,7 +352,6 @@
       "split": "test",
       "group": "penny-bare-2026-11-13",
       "speaker": "repository-owner",
-      "sha256": "43ff1cd9cd604c9537b7e34c567e8dd3a5654fab7cebe51aa32953ec255cae54",
       "bytes": 19215,
       "seconds": 1.6,
       "original_wav_sha256": "b4af3ca4e11b3da79587e501ea575bebdec60586e664fd6d4e68d3e7804c3d28"
@@ -380,7 +365,6 @@
       "split": "test",
       "group": "penny-bare-2026-11-13",
       "speaker": "repository-owner",
-      "sha256": "9ce229cbf213c8e16fed057652aa3cb4f748f73958135b4a36c8b2ad745e6e2f",
       "bytes": 31586,
       "seconds": 2.16,
       "original_wav_sha256": "412ea412c53007d009393b9ebe2fdf522c67fdb562a55c9f3eb3334e8dd27582"
@@ -397,7 +381,6 @@
       "split": "test",
       "group": "penny-bare-2026-11-13",
       "speaker": "repository-owner",
-      "sha256": "3cf02e05480db53fae141bc7a77cb9f857bd5bc04e279729f160946e3ef4dda9",
       "bytes": 21239,
       "seconds": 1.68,
       "original_wav_sha256": "8fb1d86a3c09d55a4e5c258352b4432aa24a778d64cc2382f6226ce03a8ebdc1"
@@ -411,7 +394,6 @@
       "split": "test",
       "group": "penny-bare-2026-11-13",
       "speaker": "repository-owner",
-      "sha256": "67583e629ff125dcac753f1d912c76453c6f5ee7ca88670b3617d8d9557e2cee",
       "bytes": 35009,
       "seconds": 2.16,
       "original_wav_sha256": "5db55e442412184143bbc46a008eeb205df19d6cce6454b48725383e4066243d"
@@ -427,7 +409,6 @@
       "split": "test",
       "group": "penny-bare-2026-11-13",
       "speaker": "repository-owner",
-      "sha256": "f672c0fa6471277b9b8d4061a16a71c3eaffb83d70e5829ca158dfc0eb5be39b",
       "bytes": 38155,
       "seconds": 2.4,
       "original_wav_sha256": "de6d12f3a38be037afd0b0719bcfcf3634c2dbbd2d81bfb4293422b936453944"
@@ -441,7 +422,6 @@
       "split": "test",
       "group": "penny-bare-2026-11-13",
       "speaker": "repository-owner",
-      "sha256": "2a04a74cf59822e51a482f8a2074b9baf5652780ac8ce0f2fb620339e7c993ed",
       "bytes": 46857,
       "seconds": 4.0,
       "original_wav_sha256": "1e9a763d2f8ab48c6a1b77f23ccb90be276d00ecd947ff0d2c0a76fff5878bf2"

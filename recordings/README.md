@@ -11,7 +11,7 @@ One directory per recording session. Each holds the takes as mono 16 kHz
   "notes": "MacBook microphone, office, TV two metres away",
   "clips": [
     {"index": 0, "take": "talk-quiet", "prompt": "Talk for a minute or two in a quiet room.",
-     "file": "01-talk-quiet.flac", "seconds": 94.2, "bytes": 1503211, "sha256": "…"}
+     "file": "01-talk-quiet.flac", "seconds": 94.2, "bytes": 1503211}
   ]
 }
 ```

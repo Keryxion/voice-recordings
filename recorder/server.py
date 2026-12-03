@@ -4,7 +4,7 @@ from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from http.cookies import SimpleCookie
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
-import argparse, datetime, hashlib, io, json, secrets, ssl, threading
+import argparse, datetime, io, json, secrets, ssl, threading
 
 import numpy as np
 import soundfile as sf
@@ -86,8 +86,7 @@ def save_clip(directory, index, payload):
     pending.replace(path)
     labels = {k: take[k] for k in ("positive", "positive_for") if k in take}
     session["clips"].append({"index": index, "take": take["id"], "prompt": take["text"], **labels, "file": path.name,
-                             "seconds": len(pcm) / RATE, "bytes": path.stat().st_size,
-                             "sha256": hashlib.sha256(path.read_bytes()).hexdigest()})
+                             "seconds": len(pcm) / RATE, "bytes": path.stat().st_size})
     session["clips"].sort(key=lambda c: c["index"])
     write_manifest(directory, session)
     return session
