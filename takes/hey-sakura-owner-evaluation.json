@@ -1,0 +1,228 @@
+{
+  "purpose": "owner-evaluation",
+  "target": "Hey Sakura",
+  "takes": [
+    {
+      "id": "take-01",
+      "text": "Hey Sakura.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ]
+    },
+    {
+      "id": "take-02",
+      "text": "Hey Sarah.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    },
+    {
+      "id": "take-03",
+      "text": "Hey Sakura, are you listening?",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ]
+    },
+    {
+      "id": "take-04",
+      "text": "Can you secure the gate?",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    },
+    {
+      "id": "take-05",
+      "text": "Hey Sakura, how cold is it outside?",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ]
+    },
+    {
+      "id": "take-06",
+      "text": "Hey Laura, come here.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    },
+    {
+      "id": "take-07",
+      "text": "Hey Sakura.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ]
+    },
+    {
+      "id": "take-08",
+      "text": "Sakura.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ]
+    },
+    {
+      "id": "take-09",
+      "text": "Hey Sakura, dim the hallway lights.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ]
+    },
+    {
+      "id": "take-10",
+      "text": "They saw her by the door.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    },
+    {
+      "id": "take-11",
+      "text": "Hey Sakura, remind me to water the plants.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ]
+    },
+    {
+      "id": "take-12",
+      "text": "Hey Aurora.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    },
+    {
+      "id": "take-13",
+      "text": "Hey Sakura.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ]
+    },
+    {
+      "id": "take-14",
+      "text": "Say it a little slower.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    },
+    {
+      "id": "take-15",
+      "text": "Hey Sakura, is the garage closed?",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ]
+    },
+    {
+      "id": "take-16",
+      "text": "We need a secure connection.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    },
+    {
+      "id": "take-17",
+      "text": "Hey Sakura, are you listening?",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ]
+    },
+    {
+      "id": "take-18",
+      "text": "Sarah, are you listening?",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    },
+    {
+      "id": "take-19",
+      "text": "Hey Sakura.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ]
+    },
+    {
+      "id": "take-20",
+      "text": "Sakura, is the window open?",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Sakura"
+      ]
+    },
+    {
+      "id": "take-21",
+      "text": "Hey Sakura, play the next song.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ]
+    },
+    {
+      "id": "take-22",
+      "text": "Hey, look over there.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    },
+    {
+      "id": "take-23",
+      "text": "Hey Sakura, when does the timer end?",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Sakura",
+        "Sakura"
+      ]
+    },
+    {
+      "id": "take-24",
+      "text": "The cherry blossoms are out.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    }
+  ]
+}
