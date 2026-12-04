@@ -1,0 +1,412 @@
+{
+  "id": "hey-penny-owner-eval-2026-12-03",
+  "takes": "takes/hey-penny-owner-evaluation.json",
+  "purpose": "owner-evaluation",
+  "target": "Hey Penny",
+  "capture": {
+    "sample_rate": 16000,
+    "channels": 1,
+    "echo_cancellation": true,
+    "noise_suppression": false,
+    "auto_gain_control": true
+  },
+  "notes": "",
+  "clips": [
+    {
+      "index": 0,
+      "take": "take-01",
+      "prompt": "Hey Penny.",
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ],
+      "file": "01-take-01.flac",
+      "seconds": 1.52,
+      "bytes": 18506,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "ffa513eba3a9c232a9e57e418dc8ce3bc608a0db223ec5c10c24dc20e853fa32"
+    },
+    {
+      "index": 1,
+      "take": "take-02",
+      "prompt": "Hey Jenny.",
+      "positive": false,
+      "file": "02-take-02.flac",
+      "seconds": 1.44,
+      "bytes": 19196,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "e64100da6610239c790dff605c21fcd41e92e3e66578ab90f3b98d6f9ece4dd3"
+    },
+    {
+      "index": 2,
+      "take": "take-03",
+      "prompt": "Hey Penny, are you listening?",
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ],
+      "file": "03-take-03.flac",
+      "seconds": 2.0,
+      "bytes": 29151,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "ae29757f3d553abfb977d5b9eb7c294f6b004b84e03b6657768e511a626d094a"
+    },
+    {
+      "index": 3,
+      "take": "take-04",
+      "prompt": "Can you lend me a penny?",
+      "positive": false,
+      "file": "04-take-04.flac",
+      "seconds": 2.16,
+      "bytes": 29394,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "c0f2b6e880b0e1923e84b229608c467aefdbea44ecac0c050048aa844dcae1c2"
+    },
+    {
+      "index": 4,
+      "take": "take-05",
+      "prompt": "Hey Penny, how cold is it outside?",
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ],
+      "file": "05-take-05.flac",
+      "seconds": 2.48,
+      "bytes": 36399,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "cc76fd23cebea6f3dd2b4fb43b7ef3884cf42a548d978475018648112aa8014d"
+    },
+    {
+      "index": 5,
+      "take": "take-06",
+      "prompt": "Hey Benny, come here.",
+      "positive": false,
+      "file": "06-take-06.flac",
+      "seconds": 1.92,
+      "bytes": 25905,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "b752cee7402aa089743d5cdd70d9664ef26b432168d59252991c2bfa51f4f07f"
+    },
+    {
+      "index": 6,
+      "take": "take-07",
+      "prompt": "Hey Penny.",
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ],
+      "file": "07-take-07.flac",
+      "seconds": 1.44,
+      "bytes": 18351,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "92e5d9a09352270c094c50bb13afc82816df50742b3fe01a2381793f3dce33c5"
+    },
+    {
+      "index": 7,
+      "take": "take-08",
+      "prompt": "Penny.",
+      "positive": false,
+      "file": "08-take-08.flac",
+      "seconds": 1.76,
+      "bytes": 25096,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "9f56a28a96236638656be9f5156a41f8d1df40a396827e6e20ffaa212c0fa04c"
+    },
+    {
+      "index": 8,
+      "take": "take-09",
+      "prompt": "Hey Penny, dim the hallway lights.",
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ],
+      "file": "09-take-09.flac",
+      "seconds": 2.72,
+      "bytes": 37639,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "e375c78c3bef439d8af8eeb52ae0024f6bbb55956a76853a879c92b21d7d2f49"
+    },
+    {
+      "index": 9,
+      "take": "take-10",
+      "prompt": "Pay any amount.",
+      "positive": false,
+      "file": "10-take-10.flac",
+      "seconds": 2.0,
+      "bytes": 23371,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "ecb944b90067d4ca132855b3c73233cbe848df6a7471ac6f9d117640b536383b"
+    },
+    {
+      "index": 10,
+      "take": "take-11",
+      "prompt": "Hey Penny, remind me to water the plants.",
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ],
+      "file": "11-take-11.flac",
+      "seconds": 2.8,
+      "bytes": 38045,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "051fdb6398a18a4fc1812a437ba1507453d25f3869c4dfc0f7d61bda47b58b43"
+    },
+    {
+      "index": 11,
+      "take": "take-12",
+      "prompt": "Hey Peggy.",
+      "positive": false,
+      "file": "12-take-12.flac",
+      "seconds": 1.6,
+      "bytes": 19050,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "c0d03c3c21c00b0d7010e9ed992cc506465e73aa98ca80ba0f2479b0b4308777"
+    },
+    {
+      "index": 12,
+      "take": "take-13",
+      "prompt": "Hey Penny.",
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ],
+      "file": "13-take-13.flac",
+      "seconds": 1.84,
+      "bytes": 21648,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "56cefd7550b8659abd414050a6cc264ff52b67a8fcb844dc9df03fbae4dae101"
+    },
+    {
+      "index": 13,
+      "take": "take-14",
+      "prompt": "Hey Denny, are you there?",
+      "positive": false,
+      "file": "14-take-14.flac",
+      "seconds": 2.08,
+      "bytes": 28839,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "fab89436921dd730ff718488a07af95a56b3997e6a0550bcf427c2bf29ac51dd"
+    },
+    {
+      "index": 14,
+      "take": "take-15",
+      "prompt": "Hey Penny, is the garage closed?",
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ],
+      "file": "15-take-15.flac",
+      "seconds": 2.56,
+      "bytes": 38267,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "814f7cc24714dfbd67671967bad57bf54374460ae003bb31abe43437147b9baf"
+    },
+    {
+      "index": 15,
+      "take": "take-16",
+      "prompt": "I need a pen.",
+      "positive": false,
+      "file": "16-take-16.flac",
+      "seconds": 1.92,
+      "bytes": 23624,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "cd2b432867b3a5125da0e23ab4dd835b17d5288ae70d8db3a98e87f1af4f85de"
+    },
+    {
+      "index": 16,
+      "take": "take-17",
+      "prompt": "Hey Penny, are you listening?",
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ],
+      "file": "17-take-17.flac",
+      "seconds": 2.24,
+      "bytes": 30886,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "69500ae46ba16abce0c2da80d18a1f103e5edc1daa451e7f77a4a9900c4ba15d"
+    },
+    {
+      "index": 17,
+      "take": "take-18",
+      "prompt": "Penny, are you listening?",
+      "positive": false,
+      "file": "18-take-18.flac",
+      "seconds": 2.16,
+      "bytes": 28461,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "7ae27c693e00b3c310f4d316e8da386675629f66cf5bbda08cedf1e16564f79b"
+    },
+    {
+      "index": 18,
+      "take": "take-19",
+      "prompt": "Hey Penny.",
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ],
+      "file": "19-take-19.flac",
+      "seconds": 1.68,
+      "bytes": 20432,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "6bd88b3a0a5db889765dc74bbdd24624658301486f77e06926b0fbe5f8a8a3c7"
+    },
+    {
+      "index": 19,
+      "take": "take-20",
+      "prompt": "Penny, is the window open?",
+      "positive": false,
+      "file": "20-take-20.flac",
+      "seconds": 1.76,
+      "bytes": 26005,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "579fdff6af1ef394c03ca6e013f992c66c441d1825d20c367c4f5865216cdfc0"
+    },
+    {
+      "index": 20,
+      "take": "take-21",
+      "prompt": "Hey Penny, play the next song.",
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ],
+      "file": "21-take-21.flac",
+      "seconds": 2.16,
+      "bytes": 32556,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "50d436815987712ecb0c07dda1299d04458f296bc1c9c3a5ac75171cec2c3dcf"
+    },
+    {
+      "index": 21,
+      "take": "take-22",
+      "prompt": "Hey, look over there.",
+      "positive": false,
+      "file": "22-take-22.flac",
+      "seconds": 1.92,
+      "bytes": 26384,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "fc38512565bc142626bc4bad61b5e490ba25bea5b1c0bbe37ee2ba472d23249c"
+    },
+    {
+      "index": 22,
+      "take": "take-23",
+      "prompt": "Hey Penny, when does the timer end?",
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ],
+      "file": "23-take-23.flac",
+      "seconds": 2.32,
+      "bytes": 35247,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "fa0fe4e7bba84c6386dccdedb2f7cbe2da9374a632f3354585dd570f5e6a8d4a"
+    },
+    {
+      "index": 23,
+      "take": "take-24",
+      "prompt": "Okay, sounds good.",
+      "positive": false,
+      "file": "24-take-24.flac",
+      "seconds": 1.92,
+      "bytes": 29670,
+      "split": "test",
+      "group": "hey-penny-owner-eval-2026-12-03",
+      "label_scope": [
+        "Hey Penny"
+      ],
+      "sha256": "cfeb29b95e2343325348969b6688ee8ca94cee71e45569d6660bfa22d76a89d8"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "purpose": "owner-evaluation",
+  "target": "Hey Penny",
+  "takes": [
+    {
+      "id": "take-01",
+      "text": "Hey Penny.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ]
+    },
+    {
+      "id": "take-02",
+      "text": "Hey Jenny.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    },
+    {
+      "id": "take-03",
+      "text": "Hey Penny, are you listening?",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ]
+    },
+    {
+      "id": "take-04",
+      "text": "Can you lend me a penny?",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    },
+    {
+      "id": "take-05",
+      "text": "Hey Penny, how cold is it outside?",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ]
+    },
+    {
+      "id": "take-06",
+      "text": "Hey Benny, come here.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    },
+    {
+      "id": "take-07",
+      "text": "Hey Penny.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ]
+    },
+    {
+      "id": "take-08",
+      "text": "Penny.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    },
+    {
+      "id": "take-09",
+      "text": "Hey Penny, dim the hallway lights.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ]
+    },
+    {
+      "id": "take-10",
+      "text": "Pay any amount.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    },
+    {
+      "id": "take-11",
+      "text": "Hey Penny, remind me to water the plants.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ]
+    },
+    {
+      "id": "take-12",
+      "text": "Hey Peggy.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    },
+    {
+      "id": "take-13",
+      "text": "Hey Penny.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ]
+    },
+    {
+      "id": "take-14",
+      "text": "Hey Denny, are you there?",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    },
+    {
+      "id": "take-15",
+      "text": "Hey Penny, is the garage closed?",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ]
+    },
+    {
+      "id": "take-16",
+      "text": "I need a pen.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    },
+    {
+      "id": "take-17",
+      "text": "Hey Penny, are you listening?",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ]
+    },
+    {
+      "id": "take-18",
+      "text": "Penny, are you listening?",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    },
+    {
+      "id": "take-19",
+      "text": "Hey Penny.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ]
+    },
+    {
+      "id": "take-20",
+      "text": "Penny, is the window open?",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    },
+    {
+      "id": "take-21",
+      "text": "Hey Penny, play the next song.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ]
+    },
+    {
+      "id": "take-22",
+      "text": "Hey, look over there.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    },
+    {
+      "id": "take-23",
+      "text": "Hey Penny, when does the timer end?",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": true,
+      "positive_for": [
+        "Hey Penny"
+      ]
+    },
+    {
+      "id": "take-24",
+      "text": "Okay, sounds good.",
+      "instruction": "Use your usual speaking voice. Stop after the line.",
+      "max_seconds": 7,
+      "positive": false
+    }
+  ]
+}
